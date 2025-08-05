@@ -1,0 +1,379 @@
+#container {
+  text-align: center;
+
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.c1 {
+  .i1 {
+    margin: 50px;
+    width: 50px;
+    height: 50px;
+    -webkit-clip-path: polygon(
+      50% 0%,
+      95% 25%,
+      95% 75%,
+      50% 100%,
+      5% 75%,
+      5% 25%
+    );
+    clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  }
+}
+
+#container strong {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+#container p {
+  font-size: 16px;
+  line-height: 22px;
+
+  color: #8c8c8c;
+
+  margin: 0;
+}
+
+#container a {
+  text-decoration: none;
+}
+
+.ml-50 {
+  margin-left: 50px;
+  margin-top: 50px;
+  float: left;
+}
+
+.h-1:hover {
+  cursor: pointer;
+  color: yellow;
+  // background-color: antiquewhite;
+}
+.h-2 {
+  color: pink;
+}
+.h-2:hover {
+  color: rgb(85, 5, 18);
+}
+.h-3:hover {
+  border-radius: 5px;
+  background-color: #d12424;
+}
+
+.b1 {
+  background-color: #8c8c8c;
+}
+.t1 {
+  box-shadow: 0px 0px 4px 2px rgb(96, 96, 107);
+}
+
+.t1:hover {
+  box-shadow: 0px 0px 4px 2px rgb(150, 21, 21);
+}
+.t3 {
+  color: #f6fa03;
+  // background-color: rgb(194, 16, 45);
+}
+ion-breadcrumb {
+  --color: rgb(255, 8, 0);
+  --color-active: rgb(62, 219, 0);
+  --color-hover: rgb(251, 255, 5);
+}
+.sar {
+  --background: #35e62f;
+  --background-hover: #ff0404;
+  --background-activated: #18fa03;
+  --background-focused: #f48888;
+
+  --color: rgb(48, 80, 40);
+  --color-hover: rgb(82, 52, 248);
+
+  --border-radius: 5px;
+  --border-color: #ff0000;
+  --border-style: solid;
+  --border-width: 1px;
+
+  --box-shadow: 0 2px 6px 0 rgba(172, 17, 17, 0.753);
+
+  --ripple-color: rgb(240, 5, 130);
+
+  --padding-top: 10px;
+  --padding-bottom: 5px;
+}
+
+// 1st
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+
+  height: 170px;
+  width: 400px;
+  border: 1px solid white;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+b {
+  width: 100%;
+}
+
+.ripple-parent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  overflow: hidden;
+
+  border: 1px solid #ddd;
+
+  user-select: none;
+
+  width: 100%;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.custom-parent {
+  color: #2ede1e;
+}
+
+.custom-ripple {
+  color: #501ace;
+}
+
+// 2nd
+.wrapper {
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+
+  height: 170px;
+  width: 400px;
+
+  margin: 0 auto;
+}
+
+b {
+  width: 100%;
+}
+
+.ripple-parent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  overflow: hidden;
+
+  border: 1px solid #ddd;
+
+  user-select: none;
+}
+
+.rounded-rectangle {
+  width: 250px;
+  height: 75px;
+  border-radius: 8px;
+}
+
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+}
+
+// theming
+:root {
+  --ion-color-yellow: #f0f40b;
+  --ion-color-yellow-rgb: 240, 244, 11;
+  --ion-color-yellow-contrast: #000000;
+  --ion-color-yellow-contrast-rgb: 0, 0, 0;
+  --ion-color-yellow-shade: #d3d70a;
+  --ion-color-yellow-tint: #f2f523;
+
+  --ion-color-brown: #37101c;
+  --ion-color-brown-rgb: 55, 16, 28;
+  --ion-color-brown-contrast: #ffffff;
+  --ion-color-brown-contrast-rgb: 255, 255, 255;
+  --ion-color-brown-shade: #300e19;
+  --ion-color-brown-tint: #4b2833;
+}
+.ion-color-brown {
+  --ion-color-brown: #660320;
+  --ion-color-brown-contrast: #d6d6d6;
+  --ion-color-base: var(--ion-color-brown);
+}
+
+/* Core CSS required for Ionic components to work properly */
+@import "~@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "~@ionic/angular/css/normalize.css";
+@import "~@ionic/angular/css/structure.css";
+@import "~@ionic/angular/css/typography.css";
+@import "~@ionic/angular/css/display.css";
+
+/* Optional CSS utils that can be commented out */
+@import "~@ionic/angular/css/padding.css";
+@import "~@ionic/angular/css/float-elements.css";
+@import "~@ionic/angular/css/text-alignment.css";
+@import "~@ionic/angular/css/text-transformation.css";
+@import "~@ionic/angular/css/flex-utils.css";
+
+ion-datetime {
+  --background: #99121b;
+  --background-rgb: 255, 241, 242;
+
+  border-radius: 16px;
+  box-shadow: rgba(var(--ion-color-rose-rgb), 0.3) 0px 10px 15px -3px;
+}
+
+.ion-color-rose {
+  --ion-color-rose: #831843;
+  --ion-color-rose-rgb: 131, 24, 67;
+  --ion-color-rose-contrast: #ffffff;
+  --ion-color-rose-contrast-rgb: 255, 255, 255;
+  --ion-color-rose-shade: #73153b;
+  --ion-color-rose-tint: #8f2f56;
+
+  --ion-text-color: #881337;
+  --ion-text-color-rgb: 136, 19, 55;
+
+  --ion-color-step-50: #f9e6e9;
+  --ion-color-step-100: #f3dbdf;
+  --ion-color-step-150: #edd0d6;
+  --ion-color-step-200: #e7c5cd;
+  --ion-color-step-250: #e1bac3;
+  --ion-color-step-300: #dbaeba;
+  --ion-color-step-350: #d5a3b1;
+  --ion-color-step-400: #cf98a7;
+  --ion-color-step-450: #c98d9e;
+  --ion-color-step-500: #c48295;
+  --ion-color-step-550: #be778b;
+  --ion-color-step-600: #b86c82;
+  --ion-color-step-650: #b26178;
+  --ion-color-step-700: #ac566f;
+  --ion-color-step-750: #a64b66;
+  --ion-color-step-800: #a03f5c;
+  --ion-color-step-850: #9a3453;
+  --ion-color-step-900: #94294a;
+  --ion-color-step-950: #8e1e40;
+  --ion-color-base: var(--ion-color-rose);
+  --ion-color-base-rgb: var(--ion-color-rose-rgb);
+  --ion-color-contrast: var(--ion-color-rose-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-rose-contrast-rgb);
+  --ion-color-shade: var(--ion-color-rose-shade);
+  --ion-color-tint: var(--ion-color-rose-tint);
+}
+.ion-color-yellow {
+  --ion-color-yellow: #f0f40b;
+  --ion-color-yellow-rgb: 240, 244, 11;
+  --ion-color-yellow-contrast: #000000;
+  --ion-color-yellow-contrast-rgb: 0, 0, 0;
+  --ion-color-yellow-shade: #d3d70a;
+  --ion-color-yellow-tint: #f2f523;
+  --ion-color-base: var(--ion-color-yellow);
+  --ion-color-base-rgb: var(--ion-color-yellow-rgb);
+  --ion-color-contrast: var(--ion-color-yellow-contrast);
+  --ion-color-contrast-rgb: var(--ion-color-yellow-contrast-rgb);
+  --ion-color-shade: var(--ion-color-yellow-shade);
+  --ion-color-tint: var(--ion-color-yellow-tint);
+}
+
+ion-fab-button {
+  --background: #c8ff00;
+  --background-activated: #000000;
+  // --background-hover: #00eeff;
+  --color: white;
+  --color-hover: black;
+  --border-radius: 15px;
+  --box-shadow: 0px 1px 2px 0px rgba(133, 130, 130, 0.438),
+    0px 1px 3px 1px rgba(184, 19, 19, 0.829);
+  // --color: black;
+}
+ion-fab-button:hover {
+  --background: #51ee03;
+}
+ion-fab-button:active::after {
+  background-color: #000baa;
+}
+
+// ion-fab-button::part(native) {
+//   background-color: #b7f399;
+//   border-radius: 10px;
+//   box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3), 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+//   color: rgb(224, 21, 21);
+// }
+
+// ion-fab-button::part(native):hover::after {
+//   background-color: #51f300;
+// }
+
+// ion-fab-button::part(native):active::after {
+//   background-color: #87d361;
+// }
+
+div[slot="content"] {
+  background: rgba(var(--ion-color-rose-rgb), 0.25);
+}
+ion-button[slot="fixed"] {
+  top: 80%;
+  right: 200px;
+}
+// ion-content::part(background) {
+//   background: #3b0c24;
+// }
+ion-content {
+  --background: #092004;
+  --color: #fff;
+}
+ion-content::part(scroll) {
+  color: #fff;
+}
+
+ion-col {
+  background-color: #135d54;
+  border: solid 1px #fff;
+  color: #fff;
+  text-align: center;
+}
+/**
+ * Since we are styling elements inside of ion-input
+ * we need to move this CSS to a global stylesheet. Otherwise,
+ * Angular components with encapsulation enabled will add
+ * scoped style attributes to these selectors.
+ */
+ion-input.custom.ios .input-bottom .helper-text,
+ion-input.custom.ios .input-bottom .counter,
+ion-input.custom.md .input-bottom .helper-text,
+ion-input.custom.md .input-bottom .counter {
+  color: var(--ion-color-primary);
+}
+.fr {
+  --background: transparent;
+  --color: green;
+  --placeholder-color: rgb(136, 69, 6);
+  --placeholder-opacity: 0.8;
+  --outline: 2px gray;
+  // --padding-bottom: 10px;
+  // --padding-end: 10px;
+  // --padding-start: 10px;
+  // --padding-top: 10px;
+}
+ion-skeleton-text {
+  --border-radius: 9999px;
+  --background: rgba(188, 0, 255, 0.065);
+  --background-rgb: 188, 0, 255;
+}

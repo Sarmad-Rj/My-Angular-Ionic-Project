@@ -1,0 +1,56 @@
+<ion-content [fullscreen]="true">
+  <ion-grid>
+    <ion-row>
+      <ion-col size-md="12">
+        <p>{{ person | json}}</p>
+        <p>{{ "0123456789" | slice:3:7 }}</p>
+        <p>{{ 25*2 | currency }}</p>
+        <p>{{ 25 | currency: 'EUR' }}</p>
+        <p>{{ 25 | currency: 'EUR ': 'code' }}</p>
+        <p>{{ 25 | currency: 'EUR ': 'code' : '3.5' }}</p>
+        <p>{{ 25 | currency: 'EUR ': 'code' : '.5' }}</p>
+        <!-- <p>{{ 25 | pipee }}</p> -->
+        <!-- <p>{{ myDate | Date }}</p> -->
+      </ion-col>
+      <ion-col size-md="6">
+        <ion-input
+          placeholder="Change text to uppercase"
+          [(ngModel)]="data1"
+        ></ion-input>
+      </ion-col>
+      <ion-col size-md="6">
+        <p>{{ data1 | uppercase }}</p>
+      </ion-col>
+      <ion-col size-md="6">
+        <ion-input
+          placeholder="Change text to lowercase"
+          [(ngModel)]="data2"
+        ></ion-input>
+      </ion-col>
+      <ion-col size-md="6">
+        <p>{{ data2 | lowercase }}</p>
+      </ion-col>
+      <ion-col size-md="6">
+        <ion-input
+          type="number"
+          placeholder="Find square using pipe (custom_pipe)"
+          [(ngModel)]="data3"
+        ></ion-input>
+      </ion-col>
+      <ion-col size-md="6">
+        <p>{{ data3 | pipee }}</p>
+      </ion-col>
+      <ion-col size-md="6">
+        <ion-input
+          type="mobile"
+          placeholder="Enter mobile number(working on it)"
+          [(ngModel)]="data4"
+        ></ion-input>
+      </ion-col>
+      <ion-col size-md="6">
+        <ion-button (click)="dat">ss</ion-button>
+        <p>{{ data4 | mn}}</p>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

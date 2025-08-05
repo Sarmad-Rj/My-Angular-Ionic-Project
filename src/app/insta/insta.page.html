@@ -1,0 +1,212 @@
+<!-- <ion-header lines="none" color="light">
+  <ion-accordion-group position="fixed">
+    <ion-accordion >
+      <ion-item slot="header" color="light" class="item1"><h2>instagram</h2>
+      </ion-item>
+      <div class="ion-padding p" color="light" slot="content">Following
+         <ion-icon name="person-circle-outline"></ion-icon>
+      </div>
+      <div class="ion-padding p" slot="content">Favrorites
+        <ion-icon name="star-outline" slot="end"></ion-icon>
+      </div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-list lines="none">
+    <ion-item color="light" lines="none">
+      <ion-icon slot="end" class="ion" name="heart-outline"></ion-icon>
+      <ion-icon slot="end" class="ion" name="chatbubble-ellipses-outline"></ion-icon>
+      <ion-icon slot="end" class="ion" name="duplicate-outline"></ion-icon>
+    </ion-item>
+  </ion-list>
+</ion-header> -->
+
+<ion-content color="light">
+  <ion-accordion-group position="fixed">
+    <ion-accordion>
+      <ion-item slot="header" color="light" class="item1"
+        ><h2>instagram</h2>
+      </ion-item>
+      <div class="ion-padding p" color="light" slot="content">
+        <ion-row class="row6 ion-justify-content-between">
+          <ion-col class="col8"><p class="t8">Following</p></ion-col>
+          <ion-col class="col8"
+            ><ion-icon class="icon5" name="person-circle-outline"></ion-icon
+          ></ion-col>
+        </ion-row>
+      </div>
+      <div class="ion-padding p" slot="content">
+        <ion-row class="row6 ion-justify-content-between">
+          <ion-col class="col8"><p class="t8">Favorite</p></ion-col>
+          <ion-col class="col8"
+            ><ion-icon class="icon5" name="star-outline"></ion-icon
+          ></ion-col>
+        </ion-row>
+      </div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-list lines="none">
+    <ion-item color="light" lines="none">
+      <ion-icon
+        (click)="goto()"
+        slot="end"
+        class="ion"
+        name="heart-outline"
+      ></ion-icon>
+      <ion-icon
+        slot="end"
+        class="ion"
+        name="chatbubble-ellipses-outline"
+      ></ion-icon>
+      <ion-icon slot="end" class="ion" name="duplicate-outline"></ion-icon>
+    </ion-item>
+  </ion-list>
+  <ion-grid>
+    <ion-list class="list1">
+      <ion-grid class="grid1">
+        <ion-row class="row1 ion-text-center">
+          <ion-col class="col1 ion-text-wrap">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/download (2).jpeg" />
+                <!-- <ion-list class="list2">
+                  <ion-icon class="icon4" name="add" color="dark"></ion-icon>
+                </ion-list> -->
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label class="label1">Sarmad</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/download (1).jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Lilly</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/download.jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Gojo</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/images (1).jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Yor</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/images (2).jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Ahmad</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/images (3).jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Ayah</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/images.jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Noor</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/pfp.jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Hitana</ion-label>
+          </ion-col>
+          <ion-col class="col1">
+            <ion-avatar class="ava">
+              <ion-avatar class="ava1">
+                <img alt="pfp" src="./../../assets/pfp/pfp2.jpeg" />
+              </ion-avatar>
+            </ion-avatar>
+            <ion-label>Teemi</ion-label>
+          </ion-col>
+        </ion-row>
+      </ion-grid>
+    </ion-list>
+  </ion-grid>
+  <ion-row class="row2 ion-justify-content-center">
+    <ion-col class="col2" size="12" size-md="6">
+      <ion-card color="light" *ngFor="let i of test">
+        <ion-item color="light" lines="none">
+          <ion-avatar slot="start">
+            <img alt="pfp" src="{{i.avtimg}}" />
+          </ion-avatar>
+          <ion-label>{{i.name}}</ion-label>
+          <ion-icon name="ellipsis-horizontal" slot="end"></ion-icon>
+        </ion-item>
+        <img alt="mountain" src="{{i.img}}" />
+        <ion-item class="item2" color="light" lines="none">
+          <ion-icon class="icon3" name="heart-outline" slot="start"></ion-icon>
+          <!-- <ion-icon name="logo-octocat" slot="start"></ion-icon> -->
+          <ion-icon
+            class="icon2"
+            name="chatbubble-outline"
+            slot="start"
+          ></ion-icon>
+          <ion-icon
+            class="icon2"
+            name="paper-plane-outline"
+            slot="start"
+          ></ion-icon>
+          <ion-icon name="bookmark-outline" slot="end"></ion-icon>
+        </ion-item>
+        <ion-text>100 likes</ion-text>
+        <p><b>Username</b> lorem bla bla bla bla</p>
+      </ion-card>
+    </ion-col>
+    <ion-col size="12" size-md="8"></ion-col>
+  </ion-row>
+</ion-content>
+
+<ion-footer collapse="fade" color="danger">
+  <ion-row color="danger">
+    <ion-col size="2.4">
+      <ion-icon name="home-outline" color="dark" class="icon1 icon"></ion-icon>
+    </ion-col>
+    <ion-col size="2.4">
+      <ion-icon
+        name="search-outline"
+        color="dark"
+        class="icon1 icon"
+      ></ion-icon>
+    </ion-col>
+    <ion-col size="2.4">
+      <ion-icon
+        name="add-circle-outline"
+        color="dark"
+        class="icon1 icon"
+      ></ion-icon>
+    </ion-col>
+    <ion-col size="2.4">
+      <ion-icon
+        name="bag-handle-outline"
+        color="dark"
+        class="icon1 icon"
+      ></ion-icon>
+    </ion-col>
+    <ion-col size="2.4">
+      <ion-avatar class="ava2 icon">
+        <img src="./../../assets/pfp/download (2).jpeg" alt="" />
+      </ion-avatar>
+    </ion-col>
+  </ion-row>
+</ion-footer>

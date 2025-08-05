@@ -1,0 +1,143 @@
+<!-- <ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>try5</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">try5</ion-title>
+    </ion-toolbar>
+  </ion-header>
+</ion-content> -->
+<!-- .................................................................................................... -->
+<!-- <ion-header>
+  <ion-toolbar>
+    <ion-title>Products</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/cart">
+        <ion-icon name="cart"></ion-icon>
+        <ion-badge>{{cart.length}}</ion-badge>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let product of products; let i = index">
+      <ion-label>Product {{i + 1}}</ion-label>
+      <ion-button (click)="increaseQuantity(i)">+</ion-button>
+      <ion-label>{{product.quantity}}</ion-label>
+      <ion-button
+        (click)="decreaseQuantity(i)"
+        [disabled]="product.quantity === 0"
+        >-</ion-button
+      >
+      <ion-button (click)="addToCart(i)">Add to Cart</ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content> -->
+
+<ion-header>
+  <ion-toolbar>
+    <ion-title> Home </ion-title>
+  </ion-toolbar>
+  <!-- <ion-button (click)="addToCart()" expand="block" color="dark">
+    Add to Cart
+  </ion-button> -->
+</ion-header>
+
+<!-- <ion-content>
+  <ion-list>
+    <ion-item *ngFor="let item of shoppingItems">
+      <ion-label>
+        <h2>{{ item.name }}</h2>
+        <p>Quantity: {{ item.quantity }}</p>
+      </ion-label>
+      <ion-button (click)="decreaseQuantity(item)" fill="clear" color="dark">
+        -
+      </ion-button>
+      <ion-button (click)="increaseQuantity(item)" fill="clear" color="dark">
+        +
+      </ion-button>
+      <ion-button (click)="addToCart()" color="dark"> Add to Cart </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content> -->
+
+<!-- .................................................. -->
+
+<!-- <ion-content>
+  <ion-list>
+    <ion-item *ngFor="let item of shoppingItems">
+      <ion-label>
+        <h2>{{ item.name }}</h2>
+        <p>Quantity:</p>
+      </ion-label>
+      <ion-button (click)="decreaseQuantity(item)" fill="clear" color="dark">
+        -
+      </ion-button>
+      <input
+        [(ngModel)]="item.quantity"
+        type="number"
+        min="0"
+        max="{{item.availablePieces}}"
+      />
+      <ion-button (click)="increaseQuantity(item)" fill="clear" color="dark">
+        +
+      </ion-button>
+      <ion-button (click)="addToCart(item)" color="dark">
+        Add to Cart
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content> -->
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let item of shoppingItems">
+      <ion-label>
+        <h2>{{ item.name }}</h2>
+        <p>Quantity:</p>
+      </ion-label>
+      <ion-button (click)="decreaseQuantity(item)" fill="clear" color="dark">
+        -
+      </ion-button>
+      <input
+        [(ngModel)]="item.quantity"
+        (ngModelChange)="checkQuantity(item)"
+        type="number"
+        min="0"
+        max="{{item.availablePieces}}"
+      />
+      <ion-button (click)="increaseQuantity(item)" fill="clear" color="dark">
+        +
+      </ion-button>
+      <ion-button (click)="addToCart(item)" color="dark">
+        Add to Cart
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>
+
+<!-- <ion-content>
+  <ion-list>
+    <ion-item *ngFor="let item of shoppingItems">
+      <ion-label>
+        <h2>{{ item.name }}</h2>
+        Quantity:
+        <ion-input
+          [(ngModel)]="item.quantity"
+          type="number"
+          min="0"
+          max="{{item.availablePieces}}"
+        ></ion-input>
+      </ion-label>
+      <ion-button (click)="addToCart(item)" color="dark">
+        Add to Cart
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content> -->

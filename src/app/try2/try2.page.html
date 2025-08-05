@@ -1,0 +1,42 @@
+<!-- <ion-content>
+  <ion-header>
+    <ion-toolbar>
+      <ion-label>Calculator</ion-label>
+    </ion-toolbar>
+  </ion-header>
+  <div class="calculator">
+    <div class="result">{{ currentNumber }}</div>
+    <div class="buttons">
+      <button (click)="clear()">AC</button>
+      <button
+        style="color: red"
+        *ngFor="let btn of ['7', '8', '9', '/', '4', '5', '6', '*', '1', '2', '3', '-', '.', '0', '=', '+']"
+        (click)="getNumber(btn)"
+      >
+        {{ btn }}
+      </button>
+    </div>
+  </div>
+</ion-content> -->
+
+<ion-header>
+  <ion-toolbar>
+    <ion-title> Calculator </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div class="calculator">
+    <div class="result">{{ currentNumber }}</div>
+    <div class="result">{{ currentNumber }}</div>
+    <div class="buttons">
+      <ion-button style="width: 90%" (click)="clear()">AC</ion-button>
+      <ion-button
+        style="width: 30%"
+        *ngFor="let btn of ['7', '8', '9', '/', '4', '5', '6', '*', '1', '2', '3', '-', '.', '0', '=', '+']"
+        (click)="getNumber(btn)"
+        >{{ btn }}</ion-button
+      >
+    </div>
+  </div>
+</ion-content>

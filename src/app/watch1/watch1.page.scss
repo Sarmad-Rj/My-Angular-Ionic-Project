@@ -1,0 +1,353 @@
+ion-header {
+    // background-color: rgb(245, 226, 226);
+    background-color: #f4f5f8;
+    box-shadow: none;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    ion-icon {
+        font-size: 25px;
+        padding-left: 15px;
+        padding-top: 5px;
+    }
+    h4 {
+        color: black;
+        font-family: Arial, Helvetica, sans-serif;
+        margin-left: auto;
+        margin-right: auto;
+        padding-right: 30px;
+        font-weight: 600;
+    }
+}
+ion-content.md {
+    ion-grid {
+          // border: 1px solid black;
+        ion-row {
+            // border: 1px solid rgb(21, 255, 0);
+            ion-col {
+                // border: 1px solid rgb(255, 0, 0);
+                ion-card {
+                    --background: #b3adad1f;
+                    box-shadow: none;
+                    border-radius: 10px;
+                    margin: 7px 10px;
+                    .card1 {
+                        margin: 13px;
+                        --background: rgba(190, 184, 178, 0.549);
+                        box-shadow: none;
+                        float: left;
+                        width: 105px;
+                        height: 85px;
+                        border-radius: 10px;
+                        .img1 {
+                            margin-top: -10px;
+                            width: 60px;
+                            height: 100px;
+                            transform: rotate(10deg);
+                        }
+                    }
+                    .card2 {
+                        --background: rgba(252, 180, 216, 0.549);
+                        .img2 {
+                            margin-top: 2px;
+                            width: 105px;
+                            height: 70px;
+                        }
+                    }
+                    .card3 {
+                        --background: rgba(194, 200, 204, 0.549);
+                        .img3 {
+                            // z-index: 9999;
+                            margin-top: -5px;
+                            height: 85px;
+                            // width: 100px;
+                        }
+                    }
+                    .card4 {
+                        --background: rgba(251, 209, 252, 0.705);
+                        .img4 {
+                            margin-top: -3px;
+                            width: 80px;
+                            height: 80px;
+                        }
+                    }
+                    .row1 {
+                        margin-top: 13px;
+                        height: 35px;
+                        .col1 {
+                            padding: 0%;
+                            font-family: Arial, Helvetica, sans-serif;
+                            height: 35px;
+                            .p1 {
+                                margin: 10px 0px 0px 0px;
+                                color: rgb(77, 75, 75);
+                                font-size: 11px;
+                            }
+                            .p2 {
+                                font-size: 10px;
+                                float: right;
+                                padding-right: 13px;
+                                padding-top: 2px;
+                            }
+                        }
+                    }
+                    .row2 {
+                        margin: 0%;
+                        height: 50px;
+                        .col2 {
+                            padding: 0%;
+                            font-family: Arial, Helvetica, sans-serif;
+                            .p3 {
+                                margin: 0px;
+                                // margin-top: 5px;
+                                color: black;
+                                font-weight: 800;
+                                font-size: 11px;
+                            }
+                            .row3 {
+                                margin-top: 15px;
+                                bottom: 0%;
+                                padding: 0%;
+                                .col3 {
+                                    padding: 0%;
+                                    ion-list {
+                                        background-color: #f4f5f8;
+                                        border: 1px solid rgb(253, 108, 12);
+                                        border-radius: 8px;
+                                        width: 55px;
+                                        height: 30px;
+                                        float: right;
+                                        margin-right: 13px;
+                                        .icon1 {
+                                            color: rgb(253, 108, 12);
+                                            float: left;
+                                            margin-left: 3px;
+                                        }
+                                        .p4 {
+                                            color: rgb(77, 75, 75);
+                                            // float: left;
+                                            margin: 0px;
+                                            padding: 0%;
+                                        }
+                                        .icon2 {
+                                            color: rgb(253, 108, 12);
+                                            float: right;
+                                            margin-right: 3px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+// @media only screen and (max-width: 310px) 
+// {
+
+//     .p3 {
+//         font-size: 5px;
+//         color: yellow;
+//     }
+// }
+
+.ion-content-scroll-host {
+    position: absolute;
+    overflow-y: auto;
+}
+ion-footer {
+    font-family: Arial, Helvetica, sans-serif;
+    // background-color: rgb(245, 226, 226);
+    background-color: #f4f5f8;
+    box-shadow: none;
+    height: 130px;
+    .f-grid {
+        // border: 1px solid black;
+        .f-row1 {
+            // border: 1px solid rgb(255, 0, 0);
+            .f-col1 {
+                // border: 1px solid yellow;
+                .fp1 {
+                    margin-top: 6px;
+                    color: black;
+                    letter-spacing: 1px;
+                }
+            }
+            .f-col2 {
+                // border: 1px solid yellow;
+                .fp2 {
+                    color: rgb(253, 108, 12);
+                    font-size: 14px;
+                    margin-top: 7px;
+                    font-weight: 800;
+                    float: right;
+                }
+            }
+            .w {
+                border: 1px solid transparent;
+            }
+        }
+        .f-row2 {
+            // border: 1px solid rgb(255, 0, 0);
+            .f-col3 {
+                // border: 1px solid yellow;
+                padding: 0%;
+                ion-button {
+                    width: 90%;
+                    --background: rgb(253, 108, 12);
+                    --border-radius: 10px;
+                    --padding-top: 15px;
+                    --padding-bottom: 15px;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ion-content.ios {
+    ion-grid {
+        // border: 1px solid black;
+        ion-row {
+            // border: 1px solid rgb(21, 255, 0);
+            ion-col {
+                // border: 1px solid rgb(255, 0, 0);
+                ion-card {
+                    --background: #b3adad1f;
+                    box-shadow: none;
+                    border-radius: 10px;
+                    margin: 10px 16px;
+                    .card1 {
+                        margin: 13px;
+                        --background: rgba(190, 184, 178, 0.549);
+                        box-shadow: none;
+                        float: left;
+                        width: 105px;
+                        height: 85px;
+                        border-radius: 10px;
+                        .img1 {
+                            margin-top: -10px;
+                            width: 60px;
+                            height: 100px;
+                            transform: rotate(10deg);
+                        }
+                    }
+                    .card2 {
+                        --background: rgba(252, 180, 216, 0.549);
+                        .img2 {
+                            margin-top: 2px;
+                            width: 105px;
+                            height: 70px;
+                        }
+                    }
+                    .card3 {
+                        --background: rgba(194, 200, 204, 0.549);
+                        .img3 {
+                            z-index: 9999;
+                            margin-top: -30px;
+                            height: 85px;
+                            // width: 100px;
+                        }
+                    }
+                    .card4 {
+                        --background: rgba(251, 209, 252, 0.705);
+                        .img4 {
+                            margin-top: -3px;
+                            width: 80px;
+                            height: 80px;
+                        }
+                    }
+                    .row1 {
+                        margin-top: 13px;
+                        height: 35px;
+                        .col1 {
+                            padding: 0%;
+                            font-family: Arial, Helvetica, sans-serif;
+                            height: 35px;
+                            .p1 {
+                                margin: 10px 0px 0px 0px;
+                                color: rgb(77, 75, 75);
+                                // font-size: 13px;
+                            }
+                            .p2 {
+                                font-size: 11px;
+                                float: right;
+                                padding-right: 13px;
+                                padding-top: 2px;
+                            }
+                        }
+                    }
+                    .row2 {
+                        margin: 0%;
+                        height: 50px;
+                        .col2 {
+                            padding: 0%;
+                            font-family: Arial, Helvetica, sans-serif;
+                            .p3 {
+                                margin: 0px;
+                                // margin-top: 5px;
+                                color: black;
+                                font-weight: 800;
+                                font-size: 13px;
+                            }
+                            .row3 {
+                                margin-top: 18px;
+                                bottom: 0%;
+                                padding: 0%;
+                                .col3 {
+                                    padding: 0%;
+                                    ion-list {
+                                        background-color: #f4f5f8;
+                                        border: 1px solid rgb(253, 108, 12);
+                                        border-radius: 8px;
+                                        width: 50px;
+                                        height: 30px;
+                                        float: right;
+                                        margin-right: 13px;
+                                        display: flex;
+                                        align-items: center;
+                                        .icon1 {
+                                            color: rgb(253, 108, 12);
+                                            float: left;
+                                            margin-left: 3px;
+                                        }
+                                        .p4 {
+                                            color: rgb(77, 75, 75);
+                                            margin: 0px 5px;
+                                        }
+                                        .icon2 {
+                                            color: rgb(253, 108, 12);
+                                            float: right;
+                                            margin-right: 3px;
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,965 @@
+<ion-header mode="ios">
+  <ion-buttons slot="start">
+    <ion-back-button default-href="#"></ion-back-button>
+  </ion-buttons>
+</ion-header>
+<ion-content>
+  <ion-content class="c1">
+    <ion-item class="i1" color="dark" lines="none"></ion-item>
+  </ion-content>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 700px">
+    <div
+      style="width: 350px; height: 500px; border: 1px solid pink; float: left"
+    >
+      <ion-header>
+        <ion-toolbar>
+          <ion-segment value="all">
+            <ion-segment-button value="all">
+              <ion-label>All</ion-label>
+            </ion-segment-button>
+            <ion-segment-button value="favorites">
+              <ion-label>Favorites</ion-label>
+            </ion-segment-button>
+          </ion-segment>
+        </ion-toolbar>
+      </ion-header>
+    </div>
+    <div
+      style="width: 30%; height: 300px; border: 1px solid brown; float: left"
+    >
+      <ion-button id="open-loading">Show Loading</ion-button>
+      <ion-progress-bar type="indeterminate"></ion-progress-bar>
+      <ion-loading
+        trigger="open-loading"
+        message="Dismissing after 3 seconds..."
+        duration="3000"
+      ></ion-loading>
+      <ion-button id="trigger-button">Click Me</ion-button>
+      <ion-popover trigger="trigger-button">
+        <ng-template>
+          <ion-content class="ion-padding">Hello Styled World!</ion-content>
+        </ng-template>
+      </ion-popover>
+    </div>
+    <div
+      style="width: 500px; height: 300px; border: 1px solid brown; float: left"
+    >
+      <ion-searchbar animated="true" mode="ios"></ion-searchbar>
+      <ion-list mode="md">
+        <ion-list-header>
+          <ion-skeleton-text
+            [animated]="true"
+            style="width: 200px"
+          ></ion-skeleton-text>
+        </ion-list-header>
+        <ion-item>
+          <ion-thumbnail slot="start">
+            <ion-skeleton-text [animated]="true"></ion-skeleton-text>
+          </ion-thumbnail>
+          <ion-label>
+            <h3>
+              <ion-skeleton-text
+                [animated]="true"
+                style="width: 80%"
+              ></ion-skeleton-text>
+            </h3>
+            <p>
+              <ion-skeleton-text
+                [animated]="true"
+                style="width: 60%"
+              ></ion-skeleton-text>
+            </p>
+            <p>
+              <ion-skeleton-text
+                [animated]="true"
+                style="width: 30%"
+              ></ion-skeleton-text>
+            </p>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </div>
+  </div>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 700px">
+    <ion-list lines="full">
+      <ion-item>
+        <ion-label>Full Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Full Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Full Lines</ion-label>
+      </ion-item>
+    </ion-list>
+
+    <ion-list lines="inset">
+      <ion-item>
+        <ion-label>Inset Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Inset Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>Inset Lines</ion-label>
+      </ion-item>
+    </ion-list>
+
+    <ion-list lines="none">
+      <ion-item>
+        <ion-label>No Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>No Lines</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-label>No Lines</ion-label>
+      </ion-item>
+    </ion-list>
+    <ion-label>Default</ion-label>
+    <ion-label color="primary">Primary</ion-label>
+    <ion-label color="secondary">Secondary</ion-label>
+    <ion-label color="tertiary">Tertiary</ion-label>
+    <ion-label color="success">Success</ion-label>
+    <ion-label color="warning">Warning</ion-label>
+    <ion-label color="danger">Danger</ion-label>
+    <ion-label color="light">Light</ion-label>
+    <ion-label color="medium">Medium</ion-label>
+    <ion-label color="dark">Dark</ion-label>
+    <ion-item>
+      <ion-toggle color="danger"> </ion-toggle>
+    </ion-item>
+    <ion-item>
+      <ion-checkbox color="brown"> Checkbox </ion-checkbox>
+    </ion-item>
+    <ion-item>
+      <ion-select label="Chuk de fatay" placeholder="">
+        <ion-select-option value="">No Game Console</ion-select-option>
+        <ion-select-option>Nes</ion-select-option>
+        <ion-select-option value="n64">Nintendo64</ion-select-option>
+        <ion-select-option value="ps">PlayStation</ion-select-option>
+        <ion-select-option value="genesis">Sega Genesis</ion-select-option>
+        <ion-select-option value="saturn">Sega Saturn</ion-select-option>
+        <ion-select-option value="snes">SNES</ion-select-option>
+      </ion-select>
+    </ion-item>
+    <ion-item-sliding>
+      <ion-item [button]="true">
+        <ion-avatar aria-hidden="true" slot="start">
+          <img
+            alt=""
+            src="https://ionicframework.com/docs/img/demos/avatar.svg"
+          />
+        </ion-avatar>
+        <ion-label>Leeroy Jenkins</ion-label>
+      </ion-item>
+      <ion-item-options slot="end">
+        <ion-item-option color="warning">
+          <ion-icon slot="icon-only" name="pin"></ion-icon>
+        </ion-item-option>
+        <ion-item-option color="tertiary">
+          <ion-icon slot="icon-only" name="share"></ion-icon>
+        </ion-item-option>
+        <ion-item-option color="danger" expandable="true">
+          <ion-icon slot="icon-only" name="trash"></ion-icon>
+        </ion-item-option>
+      </ion-item-options>
+    </ion-item-sliding>
+
+    <ion-list [inset]="true">
+      <ion-item [button]="true">
+        <ion-icon
+          color="danger"
+          slot="start"
+          name="list-circle"
+          size="large"
+        ></ion-icon>
+        <ion-label>General</ion-label>
+        <ion-note slot="end">6</ion-note>
+        <ion-icon color="light" name="chevron-forward" slot="end"></ion-icon>
+      </ion-item>
+      <ion-item>
+        <ion-textarea
+          label="Comments"
+          labelPlacement="floating"
+          rows="5"
+        ></ion-textarea>
+      </ion-item>
+    </ion-list>
+    <ion-list>
+      <ion-item>
+        <ion-toggle>
+          <ion-label>Allow Notifications</ion-label>
+          <ion-note color="medium">Unsubscribe at any time</ion-note>
+        </ion-toggle>
+      </ion-item>
+      <ion-item>
+        <ion-avatar aria-hidden="true" slot="start">
+          <img alt="" src="./../../assets/1-img.jpeg" />
+        </ion-avatar>
+        <ion-label>Huey</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-avatar aria-hidden="true" slot="start">
+          <img alt="" src="./../../assets/1-img.jpeg" />
+        </ion-avatar>
+        <ion-label>Dewey</ion-label>
+      </ion-item>
+      <!-- <ion-item>
+        <ion-avatar aria-hidden="true" slot="start">
+          <img alt="" src="https://ionicframework.com/docs/img/demos/avatar.svg" />
+        </ion-avatar>
+        <ion-label>Louie</ion-label>
+      </ion-item>
+      <ion-item>
+        <ion-avatar aria-hidden="true" slot="start">
+          <img alt="" src="https://ionicframework.com/docs/img/demos/avatar.svg" />
+        </ion-avatar>
+        <ion-label>Fooie</ion-label>
+      </ion-item> -->
+    </ion-list>
+  </div>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 700px">
+    <ion-input
+      label="Solid input"
+      label-placement="floating"
+      fill="solid"
+      placeholder="Enter text"
+      class="ml-50"
+      style="width: 20%"
+    ></ion-input>
+
+    <br />
+
+    <ion-input
+      mode="ios"
+      label="Outline input"
+      label-placement="floating"
+      fill="outline"
+      placeholder="Enter text"
+      class="ml-50 fr"
+      style="width: 20%"
+    ></ion-input>
+    <ion-icon name="heart" aria-hidden="true"></ion-icon>
+    <ion-icon name="heart" aria-label="Favorite"></ion-icon>
+    <ion-button aria-label="Favorite">
+      <ion-icon name="heart" aria-hidden="true" color="danger"></ion-icon>
+    </ion-button>
+    <ion-grid>
+      <ion-row>
+        <ion-col>1</ion-col>
+        <ion-col>2</ion-col>
+        <ion-col>3</ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <ion-grid>
+      <ion-row>
+        <ion-col>1</ion-col>
+        <ion-col size="auto">2</ion-col>
+        <ion-col size="auto">
+          <ion-input placeholder="Sarmad"></ion-input>
+        </ion-col>
+        <ion-col>4</ion-col>
+        <ion-col>5</ion-col>
+        <ion-col>6</ion-col>
+      </ion-row>
+    </ion-grid>
+
+    <ion-grid>
+      <ion-row>
+        <ion-col>1</ion-col>
+        <ion-col>
+          <div style="width: 750px">2</div>
+        </ion-col>
+        <ion-col size-md="12">3</ion-col>
+        <ion-col size-sm="10" size-md="6">4</ion-col>
+        <ion-col offset="1">5</ion-col>
+        <ion-col offset-md="2">6</ion-col>
+        <ion-col offset-md="2">7</ion-col>
+        <ion-col offset-md="2">8</ion-col>
+        <ion-col push="4">9</ion-col>
+        <ion-col push="2">10</ion-col>
+        <ion-col>11</ion-col>
+        <ion-col>12</ion-col>
+      </ion-row>
+    </ion-grid>
+    <ion-fab style="margin-left: 120px; margin-top: 50px">
+      <ion-fab-button>
+        <ion-icon name="heart"></ion-icon>
+      </ion-fab-button>
+      <ion-fab-list side="end">
+        <ion-fab-button>
+          <ion-icon name="document"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="color-palette"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="globe"></ion-icon>
+        </ion-fab-button>
+      </ion-fab-list>
+    </ion-fab>
+    <ion-fab class="ml-50">
+      <ion-fab-button>
+        <ion-icon name="chevron-forward"></ion-icon>
+      </ion-fab-button>
+      <ion-fab-list side="end">
+        <ion-fab-button>
+          <ion-icon name="document"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="color-palette"></ion-icon>
+        </ion-fab-button>
+        <ion-fab-button>
+          <ion-icon name="globe"></ion-icon>
+        </ion-fab-button>
+      </ion-fab-list>
+    </ion-fab>
+    <ion-datetime-button datetime="datetime" color="rose"></ion-datetime-button>
+
+    <ion-modal [keepContentsMounted]="true">
+      <ng-template>
+        <ion-datetime id="datetime"></ion-datetime>
+      </ng-template>
+    </ion-modal>
+    <ion-datetime color="rose" class="ml-50"></ion-datetime>
+    <ion-button color="brown">Default</ion-button>
+  </div>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 700px">
+    <ion-accordion-group
+      expand="inset"
+      class="ml-50"
+      style="color: rgb(30, 255, 0)"
+    >
+      <ion-accordion value="first">
+        <ion-item
+          slot="header"
+          color="yellow"
+          style="background-color: yellow; color: rgb(30, 255, 0)"
+          lines="none"
+        >
+          <ion-label>First Accordion</ion-label>
+        </ion-item>
+        <div class="ion-padding" slot="content">First Content</div>
+      </ion-accordion>
+      <ion-accordion value="second">
+        <ion-item
+          slot="header"
+          color="yellow"
+          style="background-color: yellow"
+          lines="none"
+        >
+          <ion-label>Second Accordion</ion-label>
+        </ion-item>
+        <div class="ion-padding" slot="content">Second Content</div>
+      </ion-accordion>
+      <ion-accordion value="third">
+        <ion-item
+          slot="header"
+          color="yellow"
+          style="background-color: yellow"
+          lines="none"
+        >
+          <ion-label>Third Accordion</ion-label>
+        </ion-item>
+        <div class="ion-padding" slot="content">Third Content</div>
+      </ion-accordion>
+    </ion-accordion-group>
+    <ion-datetime
+      class="ml-50"
+      [showDefaultButtons]="true"
+      doneText="All set"
+      cancelText="Never mind"
+      color="rose"
+    >
+    </ion-datetime>
+    <ion-datetime
+      class="ml-50"
+      style="
+        width: 50%;
+        background-color: rgb(71, 6, 71);
+        color: rgb(120, 120, 218);
+        border-radius: 5px;
+      "
+    ></ion-datetime>
+    <ion-datetime
+      locale="en-GB-u-hc-h24"
+      [showDefaultTitle]="true"
+      class="ml-50"
+      [firstDayOfWeek]="6"
+    >
+      <span slot="time-label">Sarmad</span>
+      <span slot="title">Sarmad sarmad sarmad</span>
+    </ion-datetime>
+    <ion-datetime
+      presentation="date-time"
+      [showDefaultTitle]="true"
+      [preferWheel]="true"
+      class="ml-50"
+    ></ion-datetime>
+    <ion-datetime
+      presentation="date-time"
+      locale="en-GB-u-hc-h12"
+      [multiple]="true"
+      [firstDayOfWeek]="3"
+      [value]="['2022-06-03', '2022-06-13', '2022-06-29']"
+      [showDefaultTitle]="true"
+      class="ml-50"
+    ></ion-datetime>
+    <ion-content class="ion-padding t4 ml-50">
+      <h1>Heading 1</h1>
+      <h2>Heading 2</h2>
+      <h3>Heading 3</h3>
+      <h4>Heading 4</h4>
+      <h5>Heading 5</h5>
+      <h6>Heading 6</h6>
+
+      <p>
+        Here's a small text description for the content. Nothing more, nothing
+        less.
+      </p>
+    </ion-content>
+  </div>
+  <div style="width: 50%; border: 1px solid greenyellow; height: 500px">
+    <ion-content class="ion-padding">
+      <h1>
+        Scroll the content and notice that the fixed button does not scroll.
+      </h1>
+
+      <ion-button>Normal Button</ion-button>
+      <ion-button slot="fixed">Fixed Button</ion-button>
+
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean sed
+        tellus nec mauris auctor dignissim fermentum in risus. Sed nec convallis
+        sapien, id tincidunt enim. Mauris ornare eleifend nunc id mattis. Fusce
+        augue diam, sagittis nec posuere at, consectetur tempor lectus. Nulla at
+        lectus eget mauris iaculis malesuada mollis sed neque. Curabitur et
+        risus tristique, malesuada mauris finibus, elementum massa. Proin
+        lacinia mauris quis ligula blandit ullamcorper. Donec ut posuere lorem.
+        In volutpat magna vitae tellus posuere pulvinar. Nam varius ligula
+        justo, nec placerat lacus pharetra ac. Aenean massa orci, tristique in
+        nisl ut, aliquet consectetur libero. Etiam luctus placerat vulputate.
+        Aliquam ipsum massa, porttitor at mollis ut, pretium sit amet mi. In
+        neque mauris, placerat et neque vel, tempor interdum dolor. Suspendisse
+        gravida malesuada tellus, vel dapibus nisl dignissim vel. Cras ut nulla
+        sit amet erat malesuada euismod vel a nulla.
+      </p>
+      <p>
+        Phasellus sit amet iaculis odio, eget feugiat erat. Etiam sit amet
+        turpis sit amet massa viverra maximus. Aenean venenatis porttitor
+        pharetra. Fusce vulputate urna purus, vel efficitur mauris auctor non.
+        Etiam libero odio, sodales in velit a, faucibus venenatis erat. Ut
+        convallis sit amet urna in ultrices. Cras neque est, vehicula sed lorem
+        ac, placerat commodo elit. Praesent turpis metus, elementum eget iaculis
+        ac, elementum in odio. Nunc et elit faucibus, condimentum mauris
+        consequat, ornare dolor. Sed ac lectus a est blandit tempor. Etiam
+        lobortis tristique maximus.
+      </p>
+      <p>
+        Quisque tempus porttitor massa, vel condimentum risus finibus a. Aliquam
+        viverra maximus odio, id ornare justo tristique ac. Mauris euismod arcu
+        eget neque sagittis rutrum. Ut vehicula porta lacus nec lobortis.
+        Vestibulum et elit ultrices, lacinia metus in, lobortis est. Vivamus
+        nisi justo, venenatis sit amet arcu ac, congue faucibus justo. Duis
+        volutpat posuere enim, vel sagittis elit dictum et. Sed et congue
+        mauris. Nam venenatis venenatis risus, ac condimentum neque sagittis
+        sed. In eget nulla ultricies urna sollicitudin posuere. Aenean sagittis
+        congue mauris. Proin nec libero mi. In hac habitasse platea dictumst.
+        Praesent nunc nulla, dictum id molestie sed, pretium vitae turpis.
+      </p>
+      <p>
+        Pellentesque vitae dapibus lacus. Nullam suscipit ornare risus quis
+        ullamcorper. Nullam feugiat, sapien et sodales fermentum, risus ligula
+        semper risus, id efficitur ligula augue id diam. Suspendisse lobortis
+        est sit amet quam facilisis, ut vestibulum nunc dignissim. Donec at
+        vestibulum magna. Maecenas maximus pretium metus. Phasellus congue
+        sapien vel odio imperdiet, nec mollis odio euismod. Sed vel eros ut
+        sapien accumsan condimentum vehicula vitae lectus. Donec sed efficitur
+        lorem. Aenean tristique mi libero, eleifend tincidunt libero finibus at.
+        Mauris condimentum fermentum rutrum.
+      </p>
+      <p>
+        Nulla tristique ultricies suscipit. Donec non ornare elit. Vivamus id
+        pretium mauris, nec sagittis leo. Fusce mattis eget est id sollicitudin.
+        Suspendisse dictum sem magna, in imperdiet metus suscipit et.
+        Suspendisse enim enim, venenatis et orci eu, suscipit congue lacus.
+        Praesent vel ligula non eros tempor interdum. Proin justo orci,
+        ultricies vitae diam sed, semper consectetur ligula. Aenean finibus ante
+        velit, nec efficitur libero cursus cursus. Duis mi nunc, imperdiet sed
+        condimentum vel, porttitor ut lacus. Quisque dui ipsum, vehicula sed
+        vestibulum id, semper vel libero. Suspendisse tincidunt mollis
+        condimentum. Nulla facilisi. Etiam neque nisl, egestas nec iaculis sed,
+        tristique faucibus sem. Sed mollis dui quis ligula cursus rutrum.
+      </p>
+    </ion-content>
+  </div>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 700px">
+    <ion-card>
+      <ion-card-header>
+        <ion-card-title>Card Title</ion-card-title>
+        <ion-card-subtitle>Card Subtitle</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <ion-list>
+          <ion-item>
+            <ion-thumbnail slot="start" style="width: 450px; height: 150px">
+              <img
+                alt="Silhouette of mountains"
+                src="./../../assets/1-img.jpeg"
+              />
+            </ion-thumbnail>
+            <ion-label>Item</ion-label>
+          </ion-item>
+
+          <ion-item>
+            <ion-thumbnail slot="start">
+              <img
+                alt="Silhouette of mountains"
+                src="https://ionicframework.com/docs/img/demos/thumbnail.svg"
+              />
+            </ion-thumbnail>
+            <ion-label>Item</ion-label>
+          </ion-item>
+
+          <ion-item>
+            <ion-thumbnail slot="start">
+              <img
+                alt="Silhouette of mountains"
+                src="https://ionicframework.com/docs/img/demos/thumbnail.svg"
+              />
+            </ion-thumbnail>
+            <ion-label>Item</ion-label>
+          </ion-item>
+
+          <ion-item lines="none">
+            <ion-thumbnail slot="start">
+              <img alt="Silhouette of mountains" src="./" />
+            </ion-thumbnail>
+            <ion-label>Item Bla bla bla bla bla bla bla bla bla</ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-card-content>
+    </ion-card>
+    <ion-checkbox labelPlacement="start">Label at the Start</ion-checkbox>
+    <br />
+    <ion-checkbox labelPlacement="end">Label at the End</ion-checkbox> <br />
+    <ion-checkbox labelPlacement="fixed" style="width: 20px; height: 30px"
+      >Fixed Width Label</ion-checkbox
+    >
+  </div>
+  <div style="width: 100%; border: 1px solid greenyellow; height: 500px">
+    <ion-button shape="round" class="t3" color="danger">Default1</ion-button>
+    <!-- hover color nhi change ho rha   -->
+    <ion-button expand="full" style="width: 10%">Disabled</ion-button>
+    <ion-button class="ion-text-wrap" style="max-width: 300px"
+      >Default And this alos goes on and on and on and on and on and on and on
+      and on and on and on and on and on and on and on and on and on and on and
+      on and on and on and on and on</ion-button
+    >
+    <ion-button fill="clear">Clear</ion-button>
+    <ion-button fill="outline">Outline</ion-button>
+    <ion-button fill="solid">Solid</ion-button>
+    <!-- background-color line se bahir ata ha -->
+    <ion-button size="small" fill="outline" class="h-3">Small</ion-button>
+    <ion-button size="default">Default</ion-button>
+    <ion-button size="large">Large</ion-button>
+    <ion-button name="sar" class="sar">
+      <ion-icon slot="start" name="home"></ion-icon>
+      Left Icon
+    </ion-button>
+    <ion-button>
+      Right Icon
+      <ion-icon slot="end" name="star"></ion-icon>
+    </ion-button>
+    <ion-button>
+      <ion-icon slot="icon-only" name="star"></ion-icon>
+    </ion-button>
+    <div class="wrapper ml-50">
+      <div class="ion-activatable ripple-parent rounded-rectangle">
+        Bounded
+        <ion-ripple-effect class="custom-ripple"></ion-ripple-effect>
+      </div>
+      <div class="ion-activatable ripple-parent circle">
+        Unbounded
+        <ion-ripple-effect type="unbounded"></ion-ripple-effect>
+      </div>
+    </div>
+    <!-- ripple effect nhi use ho rha -->
+    <div class="wrapper">
+      <div class="ion-activatable ripple-parent custom-parent">
+        Custom Parent Color
+        <ion-ripple-effect></ion-ripple-effect>
+      </div>
+
+      <div class="ion-activatable ripple-parent custom-parent">
+        Custom Ripple Color
+        <ion-ripple-effect class="custom-ripple"></ion-ripple-effect>
+      </div>
+    </div>
+  </div>
+  <div style="width: 100%; border: 1px solid rgb(111, 153, 49); height: 500px">
+    <ion-breadcrumbs class="ml-50" style="background-color: rgb(73, 73, 73)">
+      <ion-breadcrumb href="#home">Home</ion-breadcrumb>
+      <ion-breadcrumb href="#electronics">Electronics</ion-breadcrumb>
+      <ion-breadcrumb href="#cameras">Cameras</ion-breadcrumb>
+      <ion-breadcrumb href="#film" style="color: aliceblue"
+        >Film</ion-breadcrumb
+      >
+      <ion-breadcrumb href="#film">Sarmad</ion-breadcrumb>
+      <ion-breadcrumb href="#cameras">Cameras</ion-breadcrumb>
+    </ion-breadcrumbs>
+    <ion-breadcrumbs
+      class="ml-50"
+      color="primary"
+      style="background-color: rgb(209, 98, 98)"
+    >
+      <ion-breadcrumb href="#home" class="h-2">
+        <ion-icon
+          slot="start"
+          class="home--color-hover: blue;"
+          name="Home"
+        ></ion-icon>
+        Home
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#electronics" class="h-2">
+        <ion-icon slot="start" name="flash"></ion-icon>
+        Electronics
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#cameras" class="h-2">
+        <ion-icon slot="start" name="camera"></ion-icon>
+        Cameras
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#film" class="h-2">
+        <ion-icon slot="end" name="film"></ion-icon>
+        Film
+      </ion-breadcrumb>
+    </ion-breadcrumbs>
+    <!-- hover color was not working on icons -->
+    <ion-breadcrumbs class="ml-50">
+      <ion-breadcrumb href="#home">
+        Home
+        <ion-icon slot="separator" name="arrow-forward-circle"></ion-icon>
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#electronics">
+        Electronics
+        <ion-icon slot="separator" name="arrow-forward-circle"></ion-icon>
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#cameras">
+        Cameras
+        <ion-icon slot="separator" name="arrow-forward-circle"></ion-icon>
+      </ion-breadcrumb>
+      <ion-breadcrumb href="#film">
+        <ion-icon slot="start" name="camera"></ion-icon>
+        Film
+        <ion-icon slot="separator" name="arrow-forward-circle"></ion-icon>
+      </ion-breadcrumb>
+    </ion-breadcrumbs>
+    <ion-breadcrumbs
+      color="primary"
+      [maxItems]="4"
+      [itemsBeforeCollapse]="2"
+      [itemsAfterCollapse]="1"
+      class="ml-50"
+      style="background-color: rgb(48, 48, 48)"
+    >
+      <ion-breadcrumb href="#home">Home</ion-breadcrumb>
+      <ion-breadcrumb href="#electronics">Electronics</ion-breadcrumb>
+      <ion-breadcrumb href="#photography">Photography</ion-breadcrumb>
+      <ion-breadcrumb href="#cameras">Cameras</ion-breadcrumb>
+      <ion-breadcrumb href="#film">Film</ion-breadcrumb>
+      <ion-breadcrumb href="#35mm">35 mm</ion-breadcrumb>
+    </ion-breadcrumbs>
+  </div>
+  <ion-accordion-group
+    class="ml-50"
+    style="width: 20%; border-radius: 10px; border: 2px solid white"
+  >
+    <ion-accordion
+      value="first"
+      style="border-radius: 8px 8px 0px 0px; border: 2px solid brown"
+    >
+      <ion-item slot="header" color="primary">
+        <ion-label>First Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">First Content</div>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: lightsalmon"
+      >
+        Second Content
+      </div>
+      <div class="ion-padding" slot="content">Third Content</div>
+      <div class="ion-padding" slot="content">Fourth Content</div>
+    </ion-accordion>
+    <ion-accordion
+      value="second"
+      style="
+        border-left: 2px solid brown;
+        border-right: 1px solid brown;
+        color: black;
+      "
+    >
+      <ion-item slot="header">
+        <ion-label>Second Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" color="primary" slot="content">
+        Second Content
+      </div>
+    </ion-accordion>
+    <ion-accordion
+      value="third"
+      style="
+        border-radius: 0px 0px 8px 8px;
+        border: 2px solid brown;
+        color: rgb(199, 69, 91);
+      "
+    >
+      <ion-item slot="header" color="danger">
+        <ion-label style="color: rgb(33, 255, 44)">Third Accordion</ion-label>
+      </ion-item>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: aquamarine"
+      >
+        Third Content
+      </div>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: rgb(106, 255, 205)"
+      >
+        Third Content
+      </div>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: rgb(72, 250, 191)"
+      >
+        Third Content
+      </div>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: rgb(47, 250, 182)"
+      >
+        Third Content
+      </div>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: rgb(21, 252, 175)"
+      >
+        Third Content
+      </div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-accordion-group
+    class="ml-50"
+    style="
+      width: 20%;
+      border-radius: 10px;
+      border: 2px solid white;
+      background-color: darksalmon;
+    "
+    [multiple]="true"
+    [value]="['second']"
+    expand="inset"
+  >
+    <ion-accordion value="first" [disabled]="true">
+      <ion-item slot="header" color="light">
+        <ion-label>First Accordion (disabled)</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">First Content</div>
+    </ion-accordion>
+    <ion-accordion value="second">
+      <ion-item slot="header" color="light">
+        <ion-label>Second Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Second Content</div>
+    </ion-accordion>
+    <ion-accordion value="third" [readonly]="true">
+      <ion-item slot="header" color="light">
+        <ion-label>Third Accordion (readonly)</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Third Content</div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-accordion-group
+    expand="inset"
+    class="ml-50"
+    style="
+      width: 20%;
+      border-radius: 10px;
+      border: 2px solid white;
+      background-color: olivedrab;
+    "
+  >
+    <ion-accordion value="first">
+      <ion-item slot="header" color="light">
+        <ion-label>First Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">First Content</div>
+    </ion-accordion>
+    <ion-accordion value="second" style="background-color: aqua">
+      <ion-item slot="header" color="p" style="color: rgb(29, 102, 102)">
+        <ion-label>Second Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content" style="background-color: blue">
+        Second Content
+      </div>
+    </ion-accordion>
+    <ion-accordion value="third">
+      <ion-item slot="header" color="light">
+        <ion-label>Third Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Third Content</div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-accordion-group
+    class="ml-50 t1"
+    style="
+      width: 20%;
+      border-radius: 10px;
+      border: 2px solid white;
+      background-color: rgb(173, 221, 77);
+    "
+    expand="inset"
+  >
+    <ion-accordion
+      value="first"
+      toggleIcon="caret-down-circle"
+      toggleIconSlot="start"
+    >
+      <ion-item slot="header" color="light">
+        <ion-label>First Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">First Content</div>
+    </ion-accordion>
+    <ion-accordion
+      value="second"
+      toggleIcon="caret-down-circle"
+      toggleIconSlot="start"
+    >
+      <ion-item slot="header" color="light">
+        <ion-label>Second Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Second Content</div>
+    </ion-accordion>
+    <ion-accordion
+      value="third"
+      toggleIcon="caret-down-circle"
+      toggleIconSlot="start"
+    >
+      <ion-item slot="header" color="light">
+        <ion-label>Third Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Third Content</div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <ion-accordion-group
+    expand="inset"
+    class="ml-50"
+    style="
+      border: 1px solid white;
+      background-color: blue;
+      width: 30%;
+      border-radius: 8px;
+      text-align: center;
+    "
+  >
+    <ion-accordion value="first" style="background-color: rgb(59, 170, 170)">
+      <ion-item slot="header" color="tint" style="text-align: center">
+        <ion-label>First Accordion</ion-label>
+      </ion-item>
+      <div
+        class="ion-padding"
+        slot="content"
+        style="background-color: rgb(255, 255, 2)"
+      >
+        First Content
+      </div>
+    </ion-accordion>
+    <ion-accordion value="second" style="background-color: rgb(59, 170, 170)">
+      <ion-item
+        slot="header"
+        color="tint"
+        style="text-align: center; background-color: aqua"
+      >
+        <ion-label>Second Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Second Content</div>
+    </ion-accordion>
+    <ion-accordion
+      value="third"
+      color="tint"
+      style="background-color: rgb(59, 170, 170)"
+    >
+      <ion-item slot="header" color="tint" style="text-align: center">
+        <ion-label>Third Accordion</ion-label>
+      </ion-item>
+      <div class="ion-padding" slot="content">Third Content</div>
+    </ion-accordion>
+  </ion-accordion-group>
+  <!-- color was not working (color="rose") -->
+  <div
+    style="width: 100%; border: 1px solid rgb(255, 255, 255); margin-top: 500px"
+  >
+    <ion-list class="ml-50" style="background-color: black">
+      <ion-item color="primary" style="background-color: brown">
+        <ion-badge style="background-color: gold; color: aqua" shape="round"
+          >11</ion-badge
+        >
+        <ion-label style="font-size: 20px">Badge in start slot</ion-label>
+      </ion-item>
+      <ion-item color="primary">
+        <ion-badge slot="end" style="background-color: pink">22</ion-badge>
+        <ion-label>Badge in end slot</ion-label>
+      </ion-item>
+    </ion-list>
+    <ion-list class="ml-50" style="width: 30%">
+      <ion-item>
+        <ion-label>Followers</ion-label>
+        <ion-badge color="primary" slot="" style="border-radius: 10px"
+          >22k</ion-badge
+        >
+      </ion-item>
+      <ion-item>
+        <ion-label>Likes</ion-label>
+        <ion-badge color="secondary">118k</ion-badge>
+      </ion-item>
+      <ion-item>
+        <ion-label>Stars</ion-label>
+        <ion-badge color="tertiary">34k</ion-badge>
+      </ion-item>
+      <ion-item>
+        <ion-label>Completed</ion-label>
+        <ion-badge color="success">80</ion-badge>
+      </ion-item>
+      <ion-item>
+        <ion-label>Warnings</ion-label>
+        <ion-badge color="warning">70</ion-badge>
+      </ion-item>
+      <ion-item>
+        <ion-label>Notifications</ion-label>
+        <ion-badge color="danger">1000</ion-badge>
+      </ion-item>
+    </ion-list>
+    <ion-list class="ml-50" style="width: 20%; background-color: transparent">
+      <ion-item style="background-color: pink" color="danger">
+        <ion-label style="background-color: rgba(0, 255, 255, 0.096)"
+          >Badges styled</ion-label
+        >
+        <ion-badge
+          slot="start"
+          style="text-align: center; padding: 5px 10px; border-radius: 10px"
+          >1</ion-badge
+        >
+      </ion-item>
+    </ion-list>
+  </div>
+  <div style="width: 100%; border: 1px solid white; height: 200px"></div>
+</ion-content>

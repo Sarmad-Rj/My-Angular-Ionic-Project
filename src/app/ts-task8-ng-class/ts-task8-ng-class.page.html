@@ -1,0 +1,62 @@
+<ion-content [fullscreen]="true">
+  <ion-header [translucent]="true">
+    <ion-toolbar class="ion-text-center da">
+      <ion-title>Shop</ion-title>
+      <ion-button mode="md" routerLink="/ts-task9-service" class="btn1">
+        <ion-icon style="font-size: 25px" name="cart-outline"></ion-icon>
+      </ion-button>
+      <ion-badge class="badge1">{{totalQuantity}}</ion-badge>
+      <ion-badge class="badge2">{{totalQuantity}}</ion-badge>
+      <ion-button
+        mode="md"
+        routerLink="/ts-task10-panga"
+        (click)="addToCart()"
+        class="btn2"
+      >
+        <ion-icon style="font-size: 25px" name="cart-outline"></ion-icon>
+      </ion-button>
+    </ion-toolbar>
+  </ion-header>
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" size-md="3" *ngFor="let product of products">
+        <ion-card mode="md" [ngClass]="getCardColor(product)">
+          <!-- *ngIf="product.pieces > 0" // use it when piece is 0 then card will now show // [ngClass]="getCardColor(product)"-->
+          <ion-card-header class="ion-text-center">
+            <ion-label *ngIf="product.alert" color="danger">
+              <ion-icon name="alert-circle-outline"></ion-icon>
+              Maximum Quantity Reached
+            </ion-label>
+            <ion-label color="danger" *ngIf="product.pieces === 0">
+              <ion-icon name="alert-circle-outline"></ion-icon>
+              Out of stock
+            </ion-label>
+            <ion-card-title>{{ product.name }}</ion-card-title>
+          </ion-card-header>
+
+          <ion-card-content class="ion-text-center">
+            <p>Quantity</p>
+            <ion-list>
+              <ion-buttons mode="md">
+                <ion-button
+                  mode="md"
+                  shape="round"
+                  (click)="decreaseQuantity(product)"
+                >
+                  <ion-icon name="remove-outline"></ion-icon>
+                </ion-button>
+              </ion-buttons>
+              <span>{{ product.quantity }}</span>
+              <ion-buttons>
+                <ion-button shape="round" (click)="increaseQuantity(product)">
+                  <ion-icon name="add-outline"></ion-icon>
+                </ion-button>
+              </ion-buttons>
+            </ion-list>
+          </ion-card-content>
+          <span class="span"> Available: {{ product.pieces }}</span>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>

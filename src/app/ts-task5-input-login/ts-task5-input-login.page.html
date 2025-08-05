@@ -1,0 +1,45 @@
+<ion-content [fullscreen]="true">
+  <ion-list>
+    <ion-grid>
+      <ion-row class="ion-justify-content-center">
+        <ion-col size="10" size-md="4">
+          <ion-card>
+            <h3>Login</h3>
+            <ion-input
+              mode="ios"
+              placeholder="User Name"
+              [(ngModel)]="username"
+              [disabled]="showCountdown"
+            ></ion-input>
+            <ion-icon
+              name="{{passwordIcon}}"
+              (click)="togglePasswordVisibility()"
+            ></ion-icon>
+            <ion-input
+              mode="ios"
+              placeholder="Password"
+              [(ngModel)]="password"
+              type="{{passwordType}}"
+              clearOnEdit="false"
+              [disabled]="showCountdown"
+              class="input"
+            >
+              <!-- <ion-icon
+                name="{{passwordIcon}}"
+                (click)="togglePasswordVisibility()"
+              ></ion-icon> -->
+            </ion-input>
+            <p *ngIf="showCountdown">Please try again after {{ countdown }}s</p>
+            <ion-button
+              Shape="round"
+              (click)="login()"
+              [disabled]="showCountdown"
+            >
+              Login
+            </ion-button>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-list>
+</ion-content>

@@ -1,0 +1,21 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>swiper</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <swiper-container
+    [options]="{ slidesPerView: 3, loop: true }"
+    [slidesPerView]="2"
+    [loop]="true"
+    [autoPlay]="true"
+    data-swiper-autoplay="2000"
+    [options]="{pagination: true}"
+    [pagination]="true"
+  >
+    <swiper-slide>Slide 1</swiper-slide>
+    <swiper-slide>Slide 2</swiper-slide>
+    <swiper-slide>Slide 3</swiper-slide>
+  </swiper-container>
+</ion-content>

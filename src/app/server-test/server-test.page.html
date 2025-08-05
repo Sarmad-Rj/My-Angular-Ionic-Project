@@ -1,0 +1,30 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Server-test</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Father's Name</th>
+        <th>Contact</th>
+        <th>Email</th>
+        <th>Categories</th>
+        <th>Trash</th>
+        <th>Update</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let p of recievearray">
+        <td>{{p.name}}</td>
+        <td>{{p.fatherName}}</td>
+        <td>{{p.contact}}</td>
+        <td>{{p.email}}</td>
+        <td>{{p.category}}</td>
+      </tr>
+    </tbody>
+  </table>
+</ion-content>

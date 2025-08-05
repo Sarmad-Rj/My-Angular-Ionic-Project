@@ -1,0 +1,80 @@
+ion-content.md {
+  ion-grid {
+    ion-row {
+      ion-col {
+        .card {
+          .list1 {
+            background-color: red;
+            img {
+              transform: rotate(90deg);
+            }
+            .button1 {
+              color: red;
+              --background: black;
+            }
+            .button2 {
+              color: red;
+              --background: green;
+            }
+          }
+        }
+        .card2 {
+          .list1 {
+            background-color: yellow;
+            img {
+              transform: rotate(90deg);
+            }
+            .button1 {
+              color: red;
+              --background: black;
+            }
+            .button2 {
+              color: red;
+              --background: green;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+ion-content.ios {
+  ion-grid {
+    ion-row {
+      ion-col {
+        .card {
+          .list1 {
+            background-color: purple;
+            img {
+              transform: rotate(90deg);
+            }
+            .button1 {
+              color: purple;
+              --background: red;
+            }
+            .button2 {
+              color: purple;
+              --background: gray;
+            }
+          }
+        }
+        .card2 {
+          .list1 {
+            background-color: maroon;
+            img {
+              transform: rotate(90deg);
+            }
+            .button1 {
+              color: maroon;
+              --background: blue;
+            }
+            .button2 {
+              color: red;
+              --background: yellow;
+            }
+          }
+        }
+      }
+    }
+  }
+}

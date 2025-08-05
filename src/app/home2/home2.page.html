@@ -1,0 +1,643 @@
+<ion-menu menuId="first-menu" contentId="main-content">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>First Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">This is the first menu content.</ion-content>
+</ion-menu>
+<ion-menu menuId="second-menu" contentId="main-content">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Second Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding"
+    >This is the second menu content.</ion-content
+  >
+</ion-menu>
+<ion-menu side="end" contentId="main-content">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>End Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content class="ion-padding">This is the end menu content.</ion-content>
+</ion-menu>
+<ion-modal
+  #modal
+  trigger="open1-modal"
+  [canDismiss]="canDismiss"
+  [presentingElement]="presentingElement"
+  [initialBreakpoint]="0.30"
+  [breakpoints]="[0, 0.25, 0.5, 0.75]"
+>
+  <ng-template>
+    <ion-header>
+      <ion-toolbar>
+        <ion-title>Modal</ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="modal.dismiss()">Close</ion-button>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content>
+      <p class="ion-padding-horizontal">
+        You must accept the terms and conditions to close this modal.
+      </p>
+      <ion-item>
+        <ion-checkbox
+          id="terms"
+          (ionChange)="onTermsChanged($event)"
+          [checked]="canDismiss"
+        >
+          <div class="ion-text-wrap">
+            Do you accept the terms and conditions?
+          </div>
+        </ion-checkbox>
+      </ion-item>
+    </ion-content>
+  </ng-template>
+</ion-modal>
+<ion-modal
+  #modal1
+  trigger="open2-modal"
+  [canDismiss]="canDismiss1"
+  [enterAnimation]="enterAnimation"
+  [leaveAnimation]="leaveAnimation"
+>
+  <ng-template>
+    <ion-header>
+      <ion-toolbar>
+        <ion-title>Modal</ion-title>
+        <ion-buttons slot="end">
+          <ion-button (click)="modal1.dismiss()">Close</ion-button>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content>
+      <ion-list>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=b"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Connor Smith</h2>
+            <p>Sales Rep</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=a"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Daniel Smith</h2>
+            <p>Product Designer</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=d"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Greg Smith</h2>
+            <p>Director of Operations</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=e"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Zoey Smith</h2>
+            <p>CEO</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=b"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Connor Smith</h2>
+            <p>Sales Rep</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=a"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Daniel Smith</h2>
+            <p>Product Designer</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=d"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Greg Smith</h2>
+            <p>Director of Operations</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=e"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Zoey Smith</h2>
+            <p>CEO</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=b"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Connor Smith</h2>
+            <p>Sales Rep</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=a"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Daniel Smith</h2>
+            <p>Product Designer</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=d"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Greg Smith</h2>
+            <p>Director of Operations</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=e"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Zoey Smith</h2>
+            <p>CEO</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=b"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Connor Smith</h2>
+            <p>Sales Rep</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=a"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Daniel Smith</h2>
+            <p>Product Designer</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=d"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Greg Smith</h2>
+            <p>Director of Operations</p>
+          </ion-label>
+        </ion-item>
+        <ion-item>
+          <ion-avatar slot="start">
+            <ion-img src="https://i.pravatar.cc/300?u=e"></ion-img>
+          </ion-avatar>
+          <ion-label>
+            <h2>Zoey Smith</h2>
+            <p>CEO</p>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-content>
+  </ng-template>
+</ion-modal>
+
+<ion-content [fullscreen]="true" color="">
+  <ion-refresher slot="fixed" (ionRefresh)="handleRefresh($event)">
+    <ion-refresher-content color="warning"></ion-refresher-content>
+  </ion-refresher>
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" size-md="1.65" id="action sheet">
+        <div class="container">
+          <ion-button expand="block" (click)="presentActionSheet()"
+            >Action sheet</ion-button
+          >
+          <code *ngIf="result"> {{ result }} </code>
+        </div>
+        <ion-button expand="block" (click)="openPicker()"
+          >Ion-Picker</ion-button
+        >
+      </ion-col>
+      <ion-col size-md="3" class="ion-text-center">
+        <ion-accordion-group
+          #accordionGroup
+          (ionChange)="accordionGroupChange($event)"
+        >
+          <ion-accordion value="first">
+            <ion-item slot="header" color="light">
+              <ion-label>First Accordion</ion-label>
+            </ion-item>
+            <div class="ion-padding" slot="content">
+              <ion-text color="warning">First Content</ion-text>
+            </div>
+          </ion-accordion>
+          <ion-accordion value="second">
+            <ion-item slot="header" color="light">
+              <ion-label>Second Accordion</ion-label>
+            </ion-item>
+            <div class="ion-padding" slot="content">
+              <ion-text color="warning">Second Content</ion-text>
+            </div>
+          </ion-accordion>
+          <ion-accordion value="third">
+            <ion-item slot="header" color="light">
+              <ion-label color="danger">Third Accordion</ion-label>
+            </ion-item>
+            <div class="ion-padding" slot="content" color="danger">
+              <ion-text color="danger">Third Content</ion-text>
+            </div>
+          </ion-accordion>
+        </ion-accordion-group>
+        <ion-button size="small" (click)="toggleAccordion()"
+          >Toggle 2nd Accordion</ion-button
+        >
+        <p style="margin: 0" #listenerOut></p>
+      </ion-col>
+      <ion-col size="12" size-md="7.35">
+        <ion-row>
+          <ion-col size="12" size-md="8">
+            <ion-breadcrumbs
+              [maxItems]="maxBreadcrumbs"
+              (ionCollapsedClick)="expandBreadcrumbs()"
+            >
+              <ion-breadcrumb href="#home">Home</ion-breadcrumb>
+              <ion-breadcrumb href="./../login/">Login</ion-breadcrumb>
+              <ion-breadcrumb href="#photography">Photography</ion-breadcrumb>
+              <ion-breadcrumb href="#cameras">Cameras</ion-breadcrumb>
+              <ion-breadcrumb href="#35mm" color="light">35 mm</ion-breadcrumb>
+            </ion-breadcrumbs>
+          </ion-col>
+          <ion-col size="12" size-md="4">
+            <ion-breadcrumbs
+              [maxItems]="4"
+              (ionCollapsedClick)="presentPopover($event)"
+            >
+              <ion-breadcrumb href="#home">Home</ion-breadcrumb>
+              <ion-breadcrumb href="#electronics">Electronics</ion-breadcrumb>
+              <ion-breadcrumb href="#photography">Photography</ion-breadcrumb>
+              <ion-breadcrumb href="#cameras">Cameras</ion-breadcrumb>
+              <ion-breadcrumb href="#film">Film</ion-breadcrumb>
+              <ion-breadcrumb color="light" href="#35mm">35 mm</ion-breadcrumb>
+            </ion-breadcrumbs>
+            <ion-popover
+              #popover
+              [isOpen]="isOpen"
+              (didDismiss)="isOpen = false"
+            >
+              <ng-template>
+                <ion-content>
+                  <ion-list>
+                    <ion-item
+                      *ngFor="let breadcrumb of collapsedBreadcrumbs; last as isLast"
+                      [href]="breadcrumb.href"
+                      [lines]="isLast ? 'none' : null"
+                    >
+                      <ion-label>{{ breadcrumb.textContent }}</ion-label>
+                    </ion-item>
+                  </ion-list>
+                </ion-content>
+              </ng-template>
+            </ion-popover>
+          </ion-col>
+          <ion-col size="12" size-md="1.9">
+            <div class="infinite-scroll-content">
+              <svg
+                version="1.1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                x="0px"
+                y="0px"
+                viewBox="0 0 100 100"
+                enable-background="new 0 0 100 100"
+                xml:space="preserve"
+              >
+                <circle
+                  fill="none"
+                  stroke="#1b6dff"
+                  stroke-width="4"
+                  stroke-miterlimit="10"
+                  cx="50"
+                  cy="50"
+                  r="48"
+                />
+                <line
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke="#1b6dff"
+                  stroke-width="4"
+                  stroke-miterlimit="10"
+                  x1="50"
+                  y1="50"
+                  x2="85"
+                  y2="50.5"
+                >
+                  <animateTransform
+                    attributeName="transform"
+                    dur="2s"
+                    type="rotate"
+                    from="0 50 50"
+                    to="360 50 50"
+                    repeatCount="indefinite"
+                  />
+                </line>
+                <line
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke="#1b6dff"
+                  stroke-width="4"
+                  stroke-miterlimit="10"
+                  x1="50"
+                  y1="50"
+                  x2="49.5"
+                  y2="74"
+                >
+                  <animateTransform
+                    attributeName="transform"
+                    dur="15s"
+                    type="rotate"
+                    from="0 50 50"
+                    to="360 50 50"
+                    repeatCount="indefinite"
+                  />
+                </line>
+              </svg>
+            </div>
+          </ion-col>
+        </ion-row>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-input
+          label="Default counter"
+          labelPlacement="floating"
+          [counter]="true"
+          maxlength="20"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-input
+          id="custom-input"
+          label="Custom Counter Format"
+          labelPlacement="floating"
+          [counter]="true"
+          maxlength="20"
+          [counterFormatter]="customCounterFormatter"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-input
+          color="danger"
+          label="Alphanumeric Characters"
+          labelPlacement="floating"
+          [counter]="true"
+          maxlength="8"
+          [value]="inputModel"
+          (ionInput)="onInput($event)"
+          #ionInputEl
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-input
+          label="Card number"
+          placeholder="0000 0000 0000 0000"
+          [maskito]="cardMask"
+          [maskitoElement]="maskPredicate"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-input
+          label="US phone number"
+          placeholder="+92 (xxx) xxx-xxxx"
+          [maskito]="phoneMask"
+          [maskitoElement]="maskPredicate"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <p>Tap a button below to open a specific menu.</p>
+      </ion-col>
+      <ion-col id="main-content" size="12" size-md="4">
+        <ion-button (click)="openFirstMenu()" expand="block"
+          >First Menu</ion-button
+        >
+      </ion-col>
+      <ion-col id="main-content" size="12" size-md="4">
+        <ion-button (click)="openSecondMenu()" expand="block"
+          >Second Menu</ion-button
+        >
+      </ion-col>
+      <ion-col id="main-content" size="12" size-md="4">
+        <ion-button (click)="openEndMenu()" expand="block">End Menu</ion-button>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-item color="primary" style="border-radius: 5px">
+          <ion-button slot="start" id="open-modal">Modal</ion-button>
+          <p slot="end" style="margin: 0">{{ message }}</p>
+        </ion-item>
+        <ion-modal trigger="open-modal" (willDismiss)="onWillDismiss($event)">
+          <ng-template>
+            <ion-header>
+              <ion-toolbar>
+                <ion-buttons slot="start">
+                  <ion-button (click)="cancel()">Cancel</ion-button>
+                </ion-buttons>
+                <ion-title>Welcome</ion-title>
+                <ion-buttons slot="end">
+                  <ion-button (click)="confirm()" [strong]="true"
+                    >Confirm</ion-button
+                  >
+                </ion-buttons>
+              </ion-toolbar>
+            </ion-header>
+            <ion-content class="ion-padding">
+              <ion-item>
+                <ion-input
+                  label="Enter your name"
+                  labelPlacement="stacked"
+                  type="text"
+                  placeholder="Your name"
+                  [(ngModel)]="name"
+                ></ion-input>
+              </ion-item>
+            </ion-content>
+          </ng-template>
+        </ion-modal>
+      </ion-col>
+      <ion-col size="12" size-md="2.66">
+        <ion-button id="open1-modal" expand="block">Open Modal </ion-button>
+      </ion-col>
+      <ion-col size="12" size-md="2.66">
+        <ion-button id="open2-modal" expand="block"
+          >Open Animation Modal</ion-button
+        >
+      </ion-col>
+      <!-- <ion-col style="height: 700px" size="12" size-md="3">
+        //<ion-nav-link router-direction="forward" [component]="component">
+          //<ion-button>Go to Page Two</ion-button>
+        //</ion-nav-link>
+        <ion-nav [root]="login"></ion-nav>
+      </ion-col> -->
+      <ion-col size="12" size-md="2.66">
+        <ion-nav-link router-direction="forward" [component]="login">
+          <ion-button expand="block" (click)="showWarn()"
+            >Go to Page Two</ion-button
+          >
+        </ion-nav-link>
+      </ion-col>
+      <ion-col size="12" size-md="12">
+        <ion-progress-bar
+          [buffer]="buffer"
+          [value]="progress"
+          color="warning"
+        ></ion-progress-bar>
+      </ion-col>
+      <ion-col size="12" size-md="12">
+        <ion-range
+          aria-label="Range with pin"
+          [pin]="true"
+          [pinFormatter]="pinFormatter"
+          aria-label="Range with ionChange"
+          (ionChange)="onIonChange($event)"
+        ></ion-range>
+      </ion-col>
+      <ion-col size="12" size-md="4" class="ion-text-center">
+        <ion-list style="background-color: #3880ff" *ngIf="loaded">
+          <ion-list-header color="primary">Albums</ion-list-header>
+          <ion-item color="primary">
+            <ion-thumbnail slot="start">
+              <ion-icon
+                style="width: 100%; height: 100%"
+                name="musical-notes"
+              ></ion-icon>
+            </ion-thumbnail>
+            <ion-label>
+              <h3>Abbey Road</h3>
+              <p>The Beatles</p>
+              <p>1969</p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+
+        <ion-list style="background-color: #3880ff" *ngIf="!loaded">
+          <ion-list-header color="primary">
+            <ion-skeleton-text
+              [animated]="true"
+              style="width: 80px"
+            ></ion-skeleton-text>
+          </ion-list-header>
+          <ion-item color="primary">
+            <ion-thumbnail slot="start">
+              <ion-skeleton-text [animated]="true"></ion-skeleton-text>
+            </ion-thumbnail>
+            <ion-label>
+              <h3>
+                <ion-skeleton-text
+                  [animated]="true"
+                  style="width: 80%"
+                ></ion-skeleton-text>
+              </h3>
+              <p>
+                <ion-skeleton-text
+                  [animated]="true"
+                  style="width: 60%"
+                ></ion-skeleton-text>
+              </p>
+              <p>
+                <ion-skeleton-text
+                  [animated]="true"
+                  style="width: 30%"
+                ></ion-skeleton-text>
+              </p>
+            </ion-label>
+          </ion-item>
+        </ion-list>
+
+        <ion-button (click)="loaded = !loaded">Toggle</ion-button>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-list>
+          <ion-radio-group (ionChange)="handleChange($event)">
+            <ion-item *ngFor="let food of foods; trackBy: trackItems">
+              <ion-radio [value]="food">{{ food.name }}</ion-radio>
+            </ion-item>
+          </ion-radio-group>
+        </ion-list>
+      </ion-col>
+      <ion-col size="12" size-md="4" class="ion-text-center">
+        <ion-list>
+          <!-- Casting $event to $any is a temporary fix for this bug https://github.com/ionic-team/ionic-framework/issues/24245 -->
+          <ion-reorder-group
+            [disabled]="isDisabled"
+            (ionItemReorder)="handleReorder($any($event))"
+          >
+            <ion-item>
+              <ion-label> Item 1 </ion-label>
+              <ion-reorder slot="end"></ion-reorder>
+            </ion-item>
+
+            <ion-item>
+              <ion-label> Item 2 </ion-label>
+              <ion-reorder slot="end"></ion-reorder>
+            </ion-item>
+
+            <ion-item>
+              <ion-label> Item 3 </ion-label>
+              <ion-reorder slot="end"></ion-reorder>
+            </ion-item>
+
+            <ion-item>
+              <ion-label> Item 4 </ion-label>
+              <ion-reorder slot="end"></ion-reorder>
+            </ion-item>
+
+            <ion-item>
+              <ion-label> Item 5 </ion-label>
+              <ion-reorder slot="end"></ion-reorder>
+            </ion-item>
+          </ion-reorder-group>
+        </ion-list>
+
+        <!-- The reorder gesture is disabled by default, enable it to drag and drop items -->
+        <ion-button (click)="toggleReorder()"> Toggle Reorder </ion-button>
+      </ion-col>
+      <ion-col size="12" size-md="4">
+        <ion-searchbar
+          [debounce]="1000"
+          (ionInput)="handleInput($event)"
+        ></ion-searchbar>
+        <ion-list>
+          <ion-item *ngFor="let result of results">
+            <ion-label *ngIf="result">{{ result }}</ion-label>
+          </ion-item>
+        </ion-list>
+      </ion-col>
+      <!-- <app-component1></app-component1> -->
+    </ion-row>
+  </ion-grid>
+</ion-content>
+<!-- <div class="ion-page" id="main-content">
+  <ion-content class="ion-padding"> </ion-content>
+</div> -->

@@ -1,0 +1,41 @@
+ion-content {
+  //   swiper-container {
+  //     background-color: rgba(255, 0, 0, 0.171);
+  //     height: 500px;
+  //     gap: 50px;
+  //     swiper-slide {
+  //       --bullet-background: red;
+  //       --background: rgba(255, 0, 0, 0.171);
+  //       height: 400px;
+  //       background-color: red;
+  //     }
+  //   }
+  swiper-container {
+    width: 500px;
+    height: 500px;
+    border: 2px solid rgb(128, 0, 0);
+    display: flex;
+    align-items: center;
+    position: relative;
+    justify-content: center;
+  }
+
+  swiper-slide {
+    display: flex;
+    position: relative;
+
+    flex-direction: column;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+
+    // width: 80%;
+    height: 80%;
+    --background: #3880ff;
+    background-color: #3881ff09;
+    font-size: 18px;
+
+    text-align: center;
+    border: 1px solid green;
+  }
+}

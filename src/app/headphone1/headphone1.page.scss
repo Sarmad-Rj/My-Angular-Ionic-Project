@@ -1,0 +1,169 @@
+ion-content {
+  .list {
+    padding: 0%;
+    height: 100vh;
+    background-image: linear-gradient(
+      to bottom right,
+      #ee9afa,
+      #f0a6fd,
+      #f5a2c7,
+      #d7afda,
+      #c583ed,
+      #ed62e3,
+      #aa7ce9,
+      #9c55df,
+      #8542d7
+    );
+    .ava1 {
+      position: absolute;
+      top: 13.3%;
+      right: 14.4%;
+      z-index: 10;
+      width: 55px;
+      height: 55px;
+      padding: 2px;
+      background-color: white;
+    }
+    .ava2 {
+      position: absolute;
+      top: 19.4%;
+      left: 15.3%;
+      z-index: 10;
+      width: 70px;
+      height: 70px;
+      padding: 2px;
+      background-color: white;
+    }
+    .ava3 {
+      position: absolute;
+      top: 26%;
+      left: 55%;
+      z-index: 10;
+      width: 65px;
+      height: 65px;
+      padding: 2px;
+      background-color: white;
+    }
+    .ava5 {
+      position: absolute;
+      top: 56%;
+      right: 17%;
+      z-index: 10;
+      width: 73px;
+      height: 73px;
+      padding: 2px;
+      background-color: white;
+    }
+    .row1 {
+      margin-top: 40px;
+      //   border: 1px dashed yellow;
+      height: 17vh;
+      .col1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        h1 {
+          font-family: Arial, Helvetica, sans-serif;
+          color: white;
+          font-weight: 700;
+          font-size: large;
+        }
+      }
+    }
+    .row2 {
+      .col2 {
+        // border: 1px dashed rgb(21, 255, 0);
+        padding: 0px 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .row2-1 {
+          width: 78%;
+          .col2-1 {
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 0%;
+            background-color: #ffffff34;
+            border: 0.5px solid white;
+            //   width: 67.7%;
+
+            height: 40vh;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            .t2 {
+              padding: 25px 20px 0px 23px;
+              font-size: 1.8rem;
+              font-weight: 700;
+              color: white;
+            }
+            .ava1-1 {
+              position: absolute;
+              //   top: -23.6%;
+              top: -20%;
+              right: -5.1%;
+              z-index: 10;
+              width: 55px;
+              height: 55px;
+              padding: 2px;
+              background-color: white;
+            }
+            .ava1-2 {
+              position: absolute;
+              top: -7.8%;
+              left: -3.7%;
+              z-index: 10;
+              width: 70px;
+              height: 70px;
+              padding: 2px;
+              background-color: white;
+            }
+            .ava4 {
+              position: absolute;
+              bottom: 0%;
+              padding: 2px;
+              background-color: white;
+              width: 55px;
+              height: 55px;
+            }
+            .ava1-5 {
+              position: absolute;
+              bottom: -9%;
+              right: -1.4%;
+              z-index: 10;
+              width: 73px;
+              height: 73px;
+              padding: 2px;
+              background-color: white;
+            }
+          }
+        }
+      }
+    }
+    .row3 {
+      //   border: 1px solid rgb(0, 89, 255);
+      position: absolute;
+      bottom: 7%;
+      width: 100%;
+      .col3 {
+        // border: 1px dashed rgb(185, 23, 23);
+        padding: 0px 30px;
+        .btn {
+          font-family: Arial, Helvetica, sans-serif;
+          width: 78%;
+          --padding-top: 15px;
+          --padding-bottom: 15px;
+        }
+        .btn-1 {
+          margin-top: 18px;
+          --background: linear-gradient(
+            to top right,
+            #8ed9f0,
+            #47c8ef,
+            #f5a2c7,
+            #9c55df
+          );
+        }
+      }
+    }
+  }
+}

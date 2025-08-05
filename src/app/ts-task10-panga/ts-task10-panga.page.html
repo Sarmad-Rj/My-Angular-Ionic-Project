@@ -1,0 +1,35 @@
+<ion-content>
+  <ion-header [translucent]="true">
+    <ion-toolbar class="ion-text-center da">
+      <ion-title> Cart </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-grid>
+    <ion-row>
+      <ion-col size-md="2" *ngFor="let item of cartData">
+        <ion-card [ngClass]="getCardColor(item)" class="ion-text-center">
+          <h2>{{ item.name }}</h2>
+          <p>Quantity: {{ item.quantity }}</p>
+          <ion-button (click)="deleteItem(item)" fill="clear" color="danger">
+            Cancel
+          </ion-button>
+        </ion-card>
+      </ion-col>
+      <ion-col class="ion-text-center" size="12" *ngIf="cartData.length === 0">
+        <h3>Your cart is empty.</h3>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+
+<!-- <ion-col *ngIf="cartData.length > 0">
+  <ion-card *ngFor="let item of cartData">
+    <ion-label>
+      <h2>{{ item.name }}</h2>
+      <p>Quantity: {{ item.quantity }}</p>
+    </ion-label>
+    <ion-button (click)="deleteItem(item)" fill="clear" color="danger">
+      Delete
+    </ion-button>
+  </ion-card>
+</ion-col> -->

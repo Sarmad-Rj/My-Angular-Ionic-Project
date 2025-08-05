@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400;
+  src: url(https://fonts.gstatic.com/s/cinzel/v23/8vIU7ww63mVu7gtR-kwKxNvkNOjw-tbnfY3lDQ.woff2)
+    format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+    U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191,
+    U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+ion-header {
+  padding: 4px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  background-color: #422415;
+  color: #f6a23e;
+  padding: 10px 0px;
+  ion-label {
+    font-size: 23px;
+    font-weight: 600;
+    font-family: Cinzel, serif;
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}
+ion-content {
+  --background: #7b4122;
+  background-color: #7b4122;
+  font-family: Cinzel, serif;
+  user-select: none;
+
+  ion-grid {
+    ion-row {
+      padding: 0%;
+      ion-col {
+        padding: 0%;
+        ion-card {
+          color: #f6a23e;
+          padding: 10px;
+          margin: 10px;
+          //   width: 250px;
+          border-radius: 17px;
+          background: linear-gradient(225deg, #844624, #6f3b1f);
+          box-shadow: -5px 5px 9px #422312, 5px -5px 9px #b45f32;
+          img {
+            height: 100px;
+            width: auto;
+            float: left;
+          }
+          ion-buttons {
+            position: absolute;
+            right: 0px;
+            top: 3px;
+            ion-button {
+              --padding-top: 8px;
+              --padding-bottom: 8px;
+            }
+          }
+          ion-row {
+            ion-col {
+              padding-left: 10px;
+              h2 {
+                font-family: Cinzel, serif;
+                font-size: 13px;
+                float: left;
+                color: #f6a23e;
+              }
+              .t1 {
+                color: #f6a23e;
+                float: left;
+                font-family: Cinzel, serif;
+                margin: 0;
+                font-size: 14px;
+                // span {
+                //   font-size: 14px;
+                // }
+              }
+              .t2 {
+                color: #f6a23e;
+                float: left;
+                font-family: Cinzel, serif;
+                margin: 0;
+                font-size: 12px;
+                // span {
+                //   font-size: 14px;
+                // }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media screen and (max-width: 400px) {
+  .ss {
+    font-size: 9px;
+    width: 80%;
+    background-color: red;
+    color: red;
+    border-radius: 0%;
+  }
+  span {
+    font-size: 10px;
+  }
+}
+.content {
+  --offset-bottom: auto !important;
+  --overflow: hidden;
+  overflow: auto;
+  &::-webkit-scrollbar {
+    // display: none;
+    width: 8px;
+  }
+  &::-webkit-scrollbar-thumb {
+    border-radius: 9px;
+    background-color: #422415;
+  }
+}
+ion-footer {
+  padding: 4px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  background-color: #422415;
+  color: #f6a23e;
+  padding: 10px 0px;
+  ion-label {
+    font-size: 23px;
+    font-weight: 600;
+    font-family: Cinzel, serif;
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}

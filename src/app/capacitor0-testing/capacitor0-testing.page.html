@@ -1,0 +1,32 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>capacitor0-testing</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-item (click)="takePicture()">
+    <ion-label>getPhoto() with base 64</ion-label>
+    <ion-icon name="chevron-forward"></ion-icon>
+  </ion-item>
+  <div
+    style="
+      height: 400px;
+      width: 400px;
+      background-color: rgba(0, 255, 255, 0.281);
+    "
+  >
+    <img src="" id="cameraImage" alt="" />
+  </div>
+</ion-content>
+<!-- 
+<ion-header>
+  <ion-toolbar>
+    <ion-title> Ionic Camera </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-button (click)="takePicture()">Take Picture</ion-button>
+  <img [src]="photo" *ngIf="photo" />
+</ion-content> -->

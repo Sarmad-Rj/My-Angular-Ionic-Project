@@ -1,0 +1,39 @@
+<ion-content>
+  <ion-header>
+    <ion-toolbar>
+      <ion-title
+        >Data Passing and rearrangement of data!
+        <i class="fa-brands fa-facebook"></i>
+        <!-- <i class="fa-brands fa-facebook"></i> -->
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <app-component1 (newItemEvent)="addItem($event)"></app-component1>
+  <ion-list>
+    <ion-reorder-group
+      [disabled]="false"
+      (ionItemReorder)="handleReorder($any($event))"
+    >
+      <ion-item-sliding *ngFor="let item of items">
+        <ion-item-options side="start">
+          <ion-item-option>
+            <!-- <ion-spinner name="lines"></ion-spinner> -->
+            <p style="font-size: 30px">🤌🏼🖕🏿</p>
+          </ion-item-option>
+        </ion-item-options>
+        <ion-item>
+          <ion-label>{{item}}</ion-label>
+          <ion-reorder slot="end"></ion-reorder>
+        </ion-item>
+        <ion-item-options side="end">
+          <ion-item-option color="success" (click)="edit(item)">
+            <ion-icon slot="icon-only" name="create-outline"></ion-icon>
+          </ion-item-option>
+          <ion-item-option color="danger" (click)="remove(item)">
+            <ion-icon slot="icon-only" name="trash"></ion-icon>
+          </ion-item-option>
+        </ion-item-options>
+      </ion-item-sliding>
+    </ion-reorder-group>
+  </ion-list>
+</ion-content>

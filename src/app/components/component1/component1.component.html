@@ -1,0 +1,11 @@
+<ion-list>
+  <label for="item-input">Add an Name:</label>
+</ion-list>
+<input type="text" id="item-input" #newItem placeholder="Type to add" />
+<ion-button
+  expand="full"
+  shape="round"
+  color="success"
+  (click)="addNewItem(newItem.value)"
+  >Add to parent's list</ion-button
+>

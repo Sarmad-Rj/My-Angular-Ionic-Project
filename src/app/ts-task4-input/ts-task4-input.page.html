@@ -1,0 +1,115 @@
+<ion-content [fullscreen]="true" class="img">
+  <h1>Input</h1>
+  <h5>Enter your data here for show in console:</h5>
+  <ion-grid>
+    <ion-row>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="By click Enter Key or anywhere..."
+          [(ngModel)]="data_1"
+          (ionChange)="logData1()"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="By clicking a specific key [tab]"
+          [(ngModel)]="data_2"
+          (keydown.tab)="logData2()"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="Shows typed text live in console..."
+          [(ngModel)]="data_3"
+          (ionInput)="logData3()"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="Shows typed text live in console..."
+          [(ngModel)]="data_4"
+          (ionInput)="logData4($event)"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="9" size-md="4">
+        <ion-input
+          mode="ios"
+          placeholder="Console data using button"
+          [(ngModel)]="data_5"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="3" size-md="2" class="ion-text-center">
+        <ion-button (click)="logData5()" shape="round">Log Data</ion-button>
+      </ion-col>
+      <ion-col size="6" size-md="3">
+        <ion-input
+          mode="ios"
+          placeholder="Use an identifier with a hash (#), provide direct access to an element from within the template."
+          #box
+        ></ion-input>
+      </ion-col>
+      <ion-col size="6" size-md="3">
+        <p class="t1">{{ box.value }}</p>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="Shows typed text using # attribute in the component"
+          #box1
+          (keyup.enter)="onEnter(box1.value)"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="........"
+          #box2
+          (keyup.enter)="update(box2.value)"
+          (blur)="update(box2.value)"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="Shows typed text live in console but also separate using | "
+          (keyup)="onKey($event)"
+        ></ion-input>
+      </ion-col>
+      <ion-col size="12" size-md="6">
+        <ion-input
+          mode="ios"
+          placeholder="Put it all together..."
+          #newHero
+          (keyup.enter)="addHero(newHero.value)"
+          (blur)="addHero(newHero.value); newHero.value = ''"
+        >
+        </ion-input>
+        <ion-button (click)="addHero(newHero.value)" shape="round"
+          >Add</ion-button
+        >
+      </ion-col>
+      <ion-col size="12" class="t2 col">
+        <ul>
+          <li class="t1" *ngFor="let hero of heroes">{{ hero }}</li>
+        </ul>
+      </ion-col>
+      <ion-col size="12" class="t2 col">
+        <h3 class="t1">OutPuts</h3>
+        <h3 class="t1">{{ data_1 }}</h3>
+        <h3 class="t1">{{ data_2 }}</h3>
+        <h3 class="t1">{{ data_3 }}</h3>
+        <h3 class="t1">{{ data_4 }}</h3>
+        <h3 class="t1">{{ data_5 }}</h3>
+        <h3 class="t1">{{ box1.value }}</h3>
+        <h3 class="t1">{{ data_7 }}</h3>
+        <h3 class="t1">{{ data_8 }}</h3>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+<!-- ......................Keyup-Keydown.................... -->
+<!-- (keyup.enter)="logData()" (keydown.arrowup)="logData()" -->

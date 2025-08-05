@@ -1,0 +1,321 @@
+ion-header.md {
+  box-shadow: none;
+  ion-accordion-group {
+    margin-top: 8px;
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    --ion-background-color: rgb(245, 244, 244);
+    color: black;
+    .item1 {
+      color: black;
+      --ripple-color: rgb(247, 246, 246);
+      .p {
+        color: black !important;
+      }
+      h2 {
+        padding: 0%;
+        margin-top: 6px;
+      }
+    }
+  }
+  ion-list {
+    background-color: #f4f5f8;
+    padding: 0%;
+    ion-item {
+      margin-top: 10px;
+      font-family: Arial, Helvetica, sans-serif;
+      ion-icon {
+        margin-top: 10px;
+        font-weight: 300;
+        margin-left: 15px;
+      }
+      ion-icon:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+ion-content {
+  ion-accordion-group {
+    margin-top: 8px;
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    --ion-background-color: rgb(241, 238, 238);
+    color: black;
+    ion-accordion {
+      .item1 {
+        color: black;
+        --ripple-color: rgb(247, 246, 246);
+        h2 {
+          padding: 0%;
+          margin-top: 6px;
+        }
+      }
+      .p {
+        color: black !important;
+        font-size: 25px;
+        padding: 12px;
+        .row6 {
+          // border: 1px solid black;
+          .col8 {
+            padding: 0%;
+            // border: 1px solid black;
+            .t8 {
+              margin: 0px;
+              font-size: 18px;
+            }
+            .icon5 {
+              font-size: 23px;
+              float: right;
+              margin-right: 5px;
+            }
+          }
+        }
+      }
+    }
+  }
+  ion-list {
+    background-color: #f4f5f8;
+    padding: 0%;
+    ion-item {
+      margin-top: 10px;
+      ion-icon {
+        margin-top: 10px;
+        font-weight: 300;
+        margin-left: 15px;
+      }
+      ion-icon:hover {
+        cursor: pointer;
+      }
+    }
+  }
+  ion-grid.md {
+    background-color: #f4f5f8;
+    padding: 0%;
+    .list1 {
+      background-color: #f4f5f8;
+      display: flex;
+      //   background-color: aqua;
+      height: 90px;
+      // height: 104px;
+      box-shadow: 1px 1px rgb(202, 201, 201);
+      .grid1 {
+        // border: 1px solid black;
+        .row1 {
+          // border: 1px solid red;
+          .col1 {
+            // border: 1px solid pink;
+            .ava {
+              margin-left: auto;
+              margin-right: auto;
+              padding: 2px;
+              background-image: linear-gradient(
+                to top right,
+                #feda75,
+                #fa7e1e,
+                #d62976,
+                #962fbf
+              );
+              .ava1 {
+                border: 2px solid white;
+                width: 60px;
+                height: 60px;
+                .list2 {
+                  margin: 0%;
+                  float: right;
+                  padding: 0%;
+                  position: relative;
+                  top: -20px;
+                  background-color: rgb(24, 130, 201);
+                  border-radius: 99px;
+                  height: 18px;
+                  width: 18px;
+
+                  .icon4 {
+                    margin: 0%;
+                    padding: 0%;
+                    position: relative;
+                    top: -1px;
+                  }
+                }
+              }
+            }
+            .ava:hover {
+              cursor: pointer;
+            }
+            ion-label {
+              color: black;
+            }
+            .label1 {
+              color: rgb(156, 156, 156);
+            }
+          }
+        }
+      }
+    }
+  }
+  .row2 {
+    padding: 0%;
+    .col2 {
+      padding: 0%;
+      ion-card {
+        padding: 0%;
+        margin: 0%;
+        margin-top: 2px;
+        border-radius: 0%;
+        box-shadow: none;
+        img {
+          width: 100%;
+        }
+        .item2 {
+          .icon2 {
+            padding-left: 10px;
+            margin: 0%;
+          }
+          .icon3 {
+            margin: 0%;
+            // padding-left: 5px;
+          }
+        }
+        ion-text {
+          font-weight: 600;
+          margin-left: 17px;
+        }
+        p {
+          padding: 0px 0px 10px 17px;
+          margin: 0%;
+        }
+      }
+    }
+  }
+}
+.ion-content-scroll-host {
+  position: absolute;
+  overflow-y: auto;
+}
+ion-footer {
+  ion-row {
+    text-align: center;
+    height: 50px;
+    background-color: #f4f5f8;
+    ion-col {
+      text-align: center;
+      // border: 1px solid yellow;
+      .icon1 {
+        text-align: center;
+        font-size: 27px;
+        margin-top: 7px;
+      }
+      .ava2 {
+        padding: 0%;
+        margin-left: auto;
+        margin-right: auto;
+        width: 30px;
+        height: 30px;
+        margin-top: 5px;
+      }
+      .icon1:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 280px) {
+  .ion {
+    margin-left: 6px;
+    font-size: 18px;
+  }
+}
+
+// iosiosiosiosiosiosiosiosiosiosiosisoisoisoisoisosios
+
+ion-header.ios {
+  box-shadow: none;
+  ion-accordion-group {
+    margin-top: 8px;
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    --ion-background-color: rgba(85, 85, 85, 0.349);
+    color: black;
+    .item1 {
+      color: black;
+      .p {
+        color: black !important;
+      }
+      h2 {
+        padding: 0%;
+        margin-top: 6px;
+      }
+    }
+  }
+  ion-list {
+    background-color: #f4f5f8;
+    padding: 0%;
+    ion-item {
+      margin-top: 10px;
+      ion-icon {
+        margin-top: 10px;
+        font-weight: 300;
+        margin-left: 15px;
+      }
+      ion-icon:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+ion-content {
+  ion-grid.ios {
+    background-color: #f4f5f8;
+    padding: 0%;
+    .list1 {
+      background-color: #f4f5f8;
+      display: flex;
+      //   background-color: aqua;
+      height: 96px;
+      box-shadow: 1px 1px rgb(192, 191, 191);
+      .grid1 {
+        // border: 1px solid black;
+        .row1 {
+          // border: 1px solid red;
+          .col1 {
+            // border: 1px solid pink;
+            .ava {
+              height: 64px;
+              width: 64px;
+              margin-left: auto;
+              margin-right: auto;
+              padding: 2px;
+              background-image: linear-gradient(
+                to top right,
+                #feda75,
+                #fa7e1e,
+                #d62976,
+                #962fbf
+              );
+              .ava1 {
+                border: 2px solid white;
+                width: 60px;
+                height: 60px;
+              }
+            }
+            .ava:hover {
+              cursor: pointer;
+            }
+            ion-label {
+              color: black;
+            }
+            .label1 {
+              color: rgb(156, 156, 156);
+            }
+          }
+        }
+      }
+    }
+  }
+}

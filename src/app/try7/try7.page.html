@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title> Cart </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list *ngIf="cartData.length > 0">
+    <ion-item *ngFor="let item of cartData">
+      <ion-label>
+        <h2>{{ item.name }}</h2>
+        <p>Quantity: {{ item.quantity }}</p>
+      </ion-label>
+      <ion-button (click)="deleteItem(item)" fill="clear" color="danger">
+        Cancel
+      </ion-button>
+    </ion-item>
+  </ion-list>
+  <div *ngIf="cartData.length === 0" class="empty-cart">
+    Your cart is empty.
+  </div>
+</ion-content>

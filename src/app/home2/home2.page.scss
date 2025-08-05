@@ -1,0 +1,8 @@
+ion-col {
+  border: 0.5px dashed goldenrod;
+  ::selection {
+    color: aqua;
+    background-color: red($color: #00000000);
+  }
+  user-select: none;
+}

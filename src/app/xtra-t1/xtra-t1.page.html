@@ -1,0 +1,35 @@
+<ion-content color="warning">
+  <ion-list>
+    <ion-grid>
+      <ion-row class="ion-justify-content-center">
+        <ion-col size="10" size-md="2.7">
+          <ion-card>
+            <ion-input
+              placeholder="User id"
+              [(ngModel)]="username"
+              mode="ios"
+              value="SARMAD"
+              (ionInput)="logData4($event)"
+            ></ion-input>
+            <ion-input
+              type="password"
+              placeholder="password"
+              [(ngModel)]="password"
+              (ionInput)="logData4($event)"
+              mode="ios"
+              clearOnEdit="false"
+            ></ion-input>
+            <ion-button
+              class="ion-text-capitalize"
+              *ngIf="showLoginButton"
+              (click)="login()"
+            >
+              Log in
+            </ion-button>
+          </ion-card>
+        </ion-col>
+      </ion-row>
+    </ion-grid>
+  </ion-list>
+</ion-content>
+<!-- (ionChange)="checkPassword()" -->

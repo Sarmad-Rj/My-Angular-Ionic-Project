@@ -1,0 +1,15 @@
+ion-content {
+  ion-grid {
+    ion-row {
+      ion-col {
+        ion-card {
+          --background: rgb(13, 70, 70);
+          color: white;
+        }
+        .change {
+          --background: rgb(32, 165, 165);
+        }
+      }
+    }
+  }
+}

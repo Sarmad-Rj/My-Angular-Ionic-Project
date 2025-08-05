@@ -1,0 +1,48 @@
+<ion-header [translucent]="true" class="ion-text-center">
+  <ion-label>Cart</ion-label>
+</ion-header>
+<ion-content class="content" [fullscreen]="true">
+  <ion-grid>
+    <ion-row class="ion-text-center">
+      <ion-col
+        size="12"
+        size-sm="12"
+        size-md="4"
+        *ngFor="let product of products"
+        size-lg="3"
+      >
+        <ion-card mode="md">
+          <img src="{{product.img}}" alt="" />
+          <ion-buttons mode="md">
+            <ion-button
+              mode="md"
+              shape="round"
+              (click)="removeCard(product)"
+              fill="clear"
+              ><ion-icon name="close-circle-outline"></ion-icon
+            ></ion-button>
+          </ion-buttons>
+          <ion-row>
+            <ion-col size="12">
+              <h2>{{ product.name }}</h2>
+            </ion-col>
+          </ion-row>
+          <ion-row>
+            <ion-col size="12">
+              <p class="t1">Price: {{ product.price }}$</p>
+            </ion-col>
+            <ion-col size="12">
+              <p class="t2">Quantity: {{ product.quantity }}</p>
+            </ion-col>
+            <ion-col size="12">
+              <p class="t1">Total Price: {{ product.productTotal }}$</p>
+            </ion-col>
+          </ion-row>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+<ion-footer [translucent]="true" class="ion-text-center">
+  <ion-label>Total: {{grand}}$</ion-label>
+</ion-footer>

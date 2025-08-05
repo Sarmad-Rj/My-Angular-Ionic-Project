@@ -1,0 +1,21 @@
+ion-list {
+  background-color: transparent;
+  label {
+    margin: 10px 10px;
+    padding-top: 20px;
+  }
+}
+input {
+  width: 100%;
+  height: 37px;
+  border-radius: 30px;
+  margin-top: 5px;
+  outline: none;
+  text-indent: 14px;
+  border-bottom: 1px solid green;
+  border-left: 1px solid green;
+  border-right: 1px solid green;
+}
+ion-button {
+  margin-bottom: 15px;
+}

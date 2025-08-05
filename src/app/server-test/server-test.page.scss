@@ -1,0 +1,24 @@
+ion-content {
+  table {
+    width: 100%;
+    thead {
+      tr {
+        border: 1px solid white;
+        th {
+          border: 1px solid white;
+          height: 30px;
+          font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        }
+      }
+    }
+    tbody {
+      tr {
+        th {
+          border: 1px solid white;
+          height: 30px;
+          font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+        }
+      }
+    }
+  }
+}

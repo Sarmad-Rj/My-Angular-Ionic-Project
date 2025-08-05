@@ -1,0 +1,60 @@
+<ion-content color="danger">
+  <ion-grid>
+    <ion-row class="row ion-justify-content-center">
+      <ion-col class="col" size="10" size-md="3">
+        <ion-card class="card">
+          <ion-header>
+            <ion-row class="row1">
+              <ion-col class="col1 ion-text-center">
+                <ion-text class="t1">Your Cart</ion-text>
+              </ion-col>
+            </ion-row>
+          </ion-header>
+          <ion-content class="content">
+            <ion-card class="card1" *ngFor="let p of dataReceive1">
+              <img src="{{p.img}}" alt="" />
+              <ion-row class="row4">
+                <ion-col class="col4" size="10">
+                  <p class="t4">{{p.name}}</p>
+                </ion-col>
+                <ion-col class="col4" size="2">
+                  <ion-icon name="close"></ion-icon>
+                </ion-col>
+                <ion-col class="col4" size="6">
+                  <p class="t5">Quantity: {{p.qnt1}}</p>
+                </ion-col>
+                <ion-col class="col4 ion-text-center" size="6">
+                  <p class="t6 t5">Price: {{p.totalprice}}</p>
+                </ion-col>
+              </ion-row>
+            </ion-card>
+          </ion-content>
+          <ion-footer class="ion-text-center">
+            <ion-row class="frow">
+              <ion-col class="fcol">
+                <ion-label class="t2">Total:</ion-label>
+                <ion-text class="t3 t2">{{dataReceive2}} Rs</ion-text>
+              </ion-col>
+              <ion-col class="fcol">
+                <ion-button mode="md" class="ion-text-capitalize btn">
+                  <ion-icon slot="start" name="logo-paypal"></ion-icon>
+                  Pay
+                </ion-button>
+              </ion-col>
+            </ion-row>
+          </ion-footer>
+        </ion-card>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+</ion-content>
+<!-- <ion-card-content *ngFor="let p of dataReceive">
+  <ion-item>
+    <ion-label>Quantity:</ion-label>
+    <ion-text>{{ p.qnt1 }}</ion-text>
+  </ion-item>
+  <ion-item>
+    <ion-label>Total Price:</ion-label>
+    <ion-text>{{ p.totalprice }}</ion-text>
+  </ion-item>
+</ion-card-content> -->

@@ -1,0 +1,245 @@
+ion-content.md {
+  padding: 0%;
+  ion-list {
+    padding: 0%;
+    height: 100vh;
+    position: relative;
+    top: 0%;
+    // border-radius: 0px 0px 0px 250px / 0px 0px 0px 180px ;
+    border-bottom-left-radius: 200px;
+    background-color: rgb(149, 149, 241);
+    .list1 {
+      height: 95vh;
+      position: relative;
+      top: 0%;
+      // border-radius: 0px 0px 90px 350px / 0px 0px 2px 180px ;
+      border-bottom-left-radius: 200px;
+      background-image: linear-gradient(
+        to top,
+        rgb(22, 22, 165),
+        rgb(41, 41, 248),
+        #d62976,
+        rgb(255, 17, 0),
+        red
+      );
+      ion-grid {
+        .row {
+          .col {
+            display: flex;
+            justify-content: center;
+            // align-items: center;
+            // border: 1px solid yellow;
+            height: 33vh;
+            // margin: auto;
+            ion-icon {
+              position: absolute;
+              bottom: 5%;
+              font-size: 120px;
+            }
+          }
+        }
+        .row1 {
+          // border: 1px solid rgb(65, 0, 11);
+          height: 37px;
+          .col1 {
+            padding: 0%;
+            // height: 50px;
+            // border: 1px solid blue;
+            ion-input {
+              // border: 1px solid gray;
+              border-bottom: 1px solid white;
+              // --placeholder-color: white;
+              color: white;
+              --highlight-color-focused: none;
+              --padding-top: 25px;
+              --padding-bottom: 0px;
+              // margin-top: -20px;
+              // height: 50px;
+              font-size: 14px;
+            }
+          }
+        }
+        .row2 {
+          // border: 1px solid pink;
+          .col2 {
+            margin-top: 37px;
+            // border: 1px solid orange;
+            .button1 {
+              color: black;
+              width: 100%;
+              padding: 5px;
+            }
+          }
+        }
+        .row3 {
+          margin-top: 30px;
+          // border: 1px solid pink;
+          .col3 {
+            padding: 0%;
+            // border: 1px solid orange;
+            p {
+              margin: 0%;
+              margin-top: 5px;
+              color: white;
+              font-size: 13px;
+            }
+          }
+          .col-3 {
+            // border: 1px solid green;
+            ion-avatar {
+              width: 21px;
+              height: 21px;
+              float: right;
+              margin-top: 3px;
+            }
+            .icon1 {
+              font-size: 25px;
+            }
+            .hv:hover {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+  }
+  ion-fab {
+    position: absolute;
+    bottom: 1%;
+    ion-fab-button {
+      // --color-hover: black;
+      --color: white;
+      --background: linear-gradient(
+        to top,
+        rgb(22, 22, 165),
+        rgb(41, 41, 248),
+        #d62976,
+        rgb(255, 17, 0),
+        red
+      );
+    }
+  }
+}
+
+ion-content.ios {
+  padding: 0%;
+  ion-list {
+    padding: 0%;
+    height: 100vh;
+    position: relative;
+    top: 0%;
+    // border-radius: 0px 0px 0px 250px / 0px 0px 0px 180px ;
+    border-bottom-left-radius: 200px;
+    background-color: rgb(149, 149, 241);
+    .list1 {
+      height: 95vh;
+      position: relative;
+      top: 0%;
+      // border-radius: 0px 0px 90px 350px / 0px 0px 2px 180px ;
+      border-bottom-left-radius: 200px;
+      background-image: linear-gradient(
+        to top,
+        rgb(22, 22, 165),
+        rgb(41, 41, 248),
+        #d62976,
+        rgb(255, 17, 0),
+        red
+      );
+      ion-grid {
+        .row {
+          .col {
+            display: flex;
+            justify-content: center;
+            // align-items: center;
+            // border: 1px solid yellow;
+            height: 33vh;
+            // margin: auto;
+            ion-icon {
+              position: absolute;
+              bottom: 5%;
+              font-size: 120px;
+            }
+          }
+        }
+        .row1 {
+          // border: 1px solid rgb(65, 0, 11);
+          height: 37px;
+          .col1 {
+            padding: 0%;
+            // height: 50px;
+            // border: 1px solid blue;
+            ion-input {
+              // border: 1px solid gray;
+              border-bottom: 1px solid white;
+              --placeholder-color: white;
+              color: white;
+              --highlight-color-focused: none;
+              --padding-top: 25px;
+              --padding-bottom: 0px;
+              // margin-top: -20px;
+              // height: 50px;
+              font-size: 14px;
+            }
+          }
+        }
+        .row2 {
+          // border: 1px solid pink;
+          .col2 {
+            margin-top: 37px;
+            // border: 1px solid orange;
+            .button1 {
+              color: black;
+              width: 100%;
+              padding: 0px;
+              height: 0px;
+            }
+          }
+        }
+        .row3 {
+          margin-top: 30px;
+          // border: 1px solid pink;
+          .col3 {
+            padding: 0%;
+            // border: 1px solid orange;
+            p {
+              margin: 0%;
+              margin-top: 5px;
+              color: white;
+              font-size: 13px;
+            }
+          }
+          .col-3 {
+            // border: 1px solid green;
+            ion-avatar {
+              width: 21px;
+              height: 21px;
+              float: right;
+              margin-top: 3px;
+            }
+            .icon1 {
+              font-size: 25px;
+            }
+            .hv:hover {
+              cursor: pointer;
+            }
+          }
+        }
+      }
+    }
+  }
+  ion-fab {
+    position: absolute;
+    bottom: 0%;
+    ion-fab-button {
+      // --color-hover: black;
+      --background: linear-gradient(
+        to top,
+        rgb(22, 22, 165),
+        rgb(41, 41, 248),
+        #d62976,
+        rgb(255, 17, 0),
+        red
+      );
+    }
+  }
+}

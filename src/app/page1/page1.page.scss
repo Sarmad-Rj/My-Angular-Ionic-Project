@@ -1,0 +1,201 @@
+ion-content.ios {
+  ion-grid {
+    padding: 0px;
+    ion-row {
+      padding: 0px;
+      ion-col {
+        padding: 0px;
+        .ion-list1 {
+          background-color: rgb(255, 174, 0);
+
+          width: 130px;
+          height: 130px;
+          float: right;
+          margin: 0px;
+          border-bottom-left-radius: 9999px;
+        }
+      }
+    }
+    .ion-row1 {
+      top: 35%;
+      // border: 1px solid rgb(218, 1, 1); 
+      position: fixed;
+      left: 50%;
+      transform: translate(-50%);
+      width: 100%;
+      ion-col {
+        text-align: center;
+        // border: 1px solid black;
+        ion-icon {
+          color: rgb(250, 214, 9);
+          width: 60px;
+          height: 60px;
+        }
+        ion-text {
+          h2 {
+            margin: 0px;
+            font-weight: 800;
+            font-size: xx-large;
+          }
+          sub {
+            font-size: 20px;
+            font-family: serif;
+            letter-spacing: 2px;
+          }
+        }
+      }
+    }
+    .ion-list2 {
+      background-color: transparent;
+      padding: 0px;
+      // border: 1px solid black;
+      position: absolute;
+      bottom: 0px;
+      .ion-list3 {
+        background-color: rgb(255, 174, 0);
+
+          width: 230px;
+          height: 260px;
+          border-top-right-radius: 100%;
+      }
+    }
+  }
+}
+
+ion-content.md {
+  ion-grid {
+    padding: 0px;
+    ion-row {
+      padding: 0px;
+      ion-col {
+        padding: 0px;
+        .ion-list1 {
+          background-color: rgb(255, 174, 0);
+
+          width: 130px;
+          height: 130px;
+          float: right;
+          margin: 0px;
+          border-bottom-left-radius: 9999px;
+        }
+      }
+    }
+    .ion-row1 {
+      top: 35%;
+      // border: 1px solid rgb(218, 1, 1); 
+      position: fixed;
+      left: 50%;
+      transform: translate(-50%);
+      width: 100%;
+      ion-col {
+        text-align: center;
+        // border: 1px solid black;
+        ion-icon {
+          color: rgb(250, 214, 9);
+          width: 60px;
+          height: 60px;
+        }
+        ion-text {
+          h2 {
+            margin: 0px;
+            font-weight: 800;
+            font-size: xx-large;
+          }
+          sub {
+            font-size: 20px;
+            font-family: serif;
+            letter-spacing: 2px;
+          }
+        }
+      }
+    }
+    .ion-list2 {
+      background-color: transparent;
+      padding: 0px;
+      // border: 1px solid black;
+      position: absolute;
+      bottom: 0px;
+      .ion-list3 {
+        background-color: rgb(255, 174, 0);
+
+          width: 200px;
+          height: 230px;
+          border-top-right-radius: 100%;
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// ion-content {
+//   ion-grid {
+//     padding: 0px;
+//     ion-row {
+//       padding: 0px;
+//       ion-col {
+//         padding: 0px;
+//         .ion-list1 {
+//           background-color: rgb(255, 174, 0);
+
+//           width: 130px;
+//           height: 130px;
+//           float: right;
+//           margin: 0px;
+//           border-bottom-left-radius: 9999px;
+//         }
+//       }
+//     }
+//     .ion-list-tr1 {
+//       background-color: transparent;
+//       height: 60px;
+//     }
+//     ion-row {
+//       ion-col {
+//         text-align: center;
+//         ion-icon {
+//           color: rgb(250, 214, 9);
+//           width: 60px;
+//           height: 60px;
+//         }
+//         ion-text {
+//           h2 {
+//             margin: 0px;
+//             font-weight: 800;
+//             font-size: xx-large;
+//           }
+//           sub {
+//             font-size: 20px;
+//             font-family: serif;
+//             letter-spacing: 10px;
+//           }
+//         }
+//       }
+//     }
+//     .ion-row1 {
+//       bottom: 0px;
+//       position: fixed;
+//       ion-col {
+//         .ion-list2 {
+//           background-color: rgb(255, 174, 0);
+
+//           width: 200px;
+//           height: 230px;
+//           border-top-right-radius: 100%;
+
+//         }
+//       }
+//     }
+//   }
+// }

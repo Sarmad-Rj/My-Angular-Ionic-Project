@@ -1,0 +1,33 @@
+ion-content {
+  background-image: url(./../../assets/tst-7.jpg);
+  //   --background: red;
+  --background: rgba(7, 7, 7, 0.808);
+  background-size: cover;
+  background-position: left;
+  animation: animate 25s infinite;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  ::selection {
+    background-color: transparent;
+    color: rgb(57, 181, 230);
+  }
+  ion-grid {
+    ion-row {
+      ion-col {
+        ion-input {
+          background-color: rgba(0, 255, 255, 0.24);
+          --padding-start: 10px;
+        }
+        border: 1px dotted grey;
+        p {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+@keyframes animate {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}

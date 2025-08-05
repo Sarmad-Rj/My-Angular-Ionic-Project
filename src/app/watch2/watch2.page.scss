@@ -1,0 +1,324 @@
+ion-header {
+    background-color: #f4f5f8;
+    box-shadow: none;
+    height: 70px;
+    .h-grid {
+        padding: 0%;
+        .h-row {
+            // border: 1px solid black;
+            .h-col1 {
+              // border: 1px solid black;
+              .h-button1 {
+                margin: 0%;
+                --border-radius: 9999px;
+                --padding-top: 14px;
+                --padding-bottom: 14px;
+                --background-hover: rgb(245, 24, 24);
+                --ripple-color: rgba(63, 60, 39, 0);
+                .h-icon1 {
+                    font-size: 25px;
+                    height: 35px;
+                    padding: 0px 5px;
+                    background-color: #e7e7e7;
+                    border-radius: 9999px;
+                }
+              }
+            }
+            .h-col2 {
+              .h-button2 {
+                margin: 0%;
+                --border-radius: 9999px;
+                padding-top: 4px;
+                --background-hover: red;
+                --ripple-color: rgba(63, 60, 39, 0);
+                .h-icon1 {
+                    font-size: 25px;
+                    height: 35px;
+                    padding: 0px 5px;
+                    background-color: #e7e7e7;
+                    border-radius: 9999px;
+                }
+              }
+            }
+          }
+    }
+}
+ion-content {
+  ion-grid {
+    font-family: Arial, Helvetica, sans-serif;
+    .t1 {
+      margin: 0px;
+      padding-left: 15px;
+      // font-size: 20px;
+      span {
+        color: chocolate;
+      }
+    }
+    .icon1 {
+      color: chocolate;
+      transform: rotate(-30deg);
+      font-size: 18px;
+    }
+    sub {
+      padding-left: 15px;
+      // font-size: 11px;
+      color: gray;
+    }
+    .row1 {
+      .col1 {
+        // border: 1px solid rgb(177, 54, 54);
+        float: left;
+        padding: 0%;
+        padding-left: 3px;
+        margin-top: 5px;
+        .card1 {
+          font-family: Arial, Helvetica, sans-serif;
+          padding: 0%;
+          box-shadow: none;
+          --background: rgb(248, 116, 29);
+          border-radius: 12px;
+          height: 112px;
+          // width: 270px;
+          h5 {
+            color: white;
+            font-size: 15px;
+            width: 178px;
+            margin: 15px 0px;
+            padding-left: 15px;
+            float: left;
+            z-index: 1;
+          }
+          .img1 {
+            margin-top: 15px;
+            float: right;
+            margin-right: 0px;
+            z-index: 15;
+            position: fixed;
+            width: 100px;
+            height: 100px;
+            position: absolute;
+            right: 0%;
+          }
+          .btn1 {
+            --color: rgb(250, 100, 0);
+            --background: white;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: small;
+            float: left;
+            position: absolute;
+            bottom: 12%;
+            left: 1.5%;
+            margin: 0%;
+            margin-left: 15px;
+            --padding-top: 1px;
+            --padding-bottom: 1px;
+            --padding-start: 15px;
+            --padding-end: 15px;
+          }
+        }
+      }
+    }
+    .row2 {
+      // border: 1px solid black;
+      .col2 {
+        // border: 1px solid yellow;
+        .t2 {
+          margin: 0px;
+          padding-left: 7px;
+          color: rgb(32, 32, 32);
+          font-size: 16px;
+          font-weight: 600;
+        }
+        .t3 {
+          color: rgb(243, 153, 94);
+          margin: 4px 11px 0px;
+          float: right;
+          font-size: 12px;
+        }
+        .t3:hover{
+          color: rgb(255, 72, 0);
+          cursor: pointer;
+        }
+      }
+    }
+    .row3 {
+      // border: 1px solid red;
+      .col3 {
+        // border: 1px solid green;
+        .btn2 {
+          --background: #dee2e0;
+          --color: gray;
+          --box-shadow: none;
+          border: solid 1px rgb(173, 172, 172);
+          border-radius: 4px;
+          --background-hover: rgb(228, 72, 11);
+          width: 80%;
+          --padding-top: 15px;
+          --padding-bottom: 15px;
+        }
+        .btn2:hover {
+          --background: rgb(248, 116, 29);
+          --color: white;
+          border: solid 1px rgb(255, 76, 6);
+        }
+        .btn2-1 {
+          --background: rgb(248, 116, 29);
+          --color: white;
+        }
+      }
+    }
+    .row4 {
+      // border: 1px solid rgb(228, 72, 11);
+      .col4 {
+        // border: 1px solid saddlebrown;
+        .card2 {
+          --background: #dee2e0;
+          box-shadow: none;
+          border-radius: 8px;
+          // height: 160px;
+          .c-row {
+            // border: 1px solid black;
+            .c-col {
+              padding: 0px;
+              // border: 1px solid rgb(228, 72, 11);
+              .c-list {
+                background-color: #f4f5f8;
+                width: 50px;
+                border-radius: 999px;
+                // margin: 3px 0px 0px 8px;
+                margin: 6px 0px 0px 8px;
+                height: 18px;
+                padding: 0%;
+                text-align: center;
+                .t4 {
+                  margin: 5px 0px;
+                  font-family: Arial, Helvetica, sans-serif;
+                  font-size: 9px;
+                  color: black;
+                }
+              }
+              .c-icon {
+                float: right;
+                font-size: 20px;
+                color: rgb(179, 176, 176);
+                margin-right: 7px;
+                margin-top: 4px;
+                --color-activated: #008341;
+                --color-focused: #009c4e;
+              }
+              .c-icon:hover {
+                color: rgb(248, 116, 29);
+                cursor: pointer;
+              }
+              .c-icon:focus {
+                color: rgb(248, 116, 29);
+              }
+            }
+          }
+          .c-row1 {
+            padding: 0%;
+            // border: 1px solid blue;
+            height: 100px;
+            .c-col1 {
+              padding: 0%;
+              text-align: center;
+              .img2 {
+                // border: 1px solid rgb(51, 255, 0);
+                width: 100px;
+                height: 100px;
+                transform: rotate(35deg);
+                margin-top: -7px;
+              }
+              .img3 {
+                margin-top: -15px;
+                width: 70px;
+                height: 110px;
+                transform: rotate(10deg);
+              }
+              .img4 {
+                margin-top: -8px;
+                width: 105px;
+                height: 105px;
+              }
+              .img5 {
+                margin-top: 7px;
+                width: 80px;
+                height: 80px;
+              }
+              .img6 {
+                width: 90px;
+                height: 90px;
+              }
+              .img7 {
+                margin-top: 6px;
+                width: 84px;
+                height: 84px;
+                transform: rotate(35deg);
+              }
+              .img8 {
+                margin-top: -10px;
+                width: 100px;
+                height: 100px;
+                transform: rotate(10deg);
+              }
+            }
+          }
+          .t5 {
+            float: left;
+            color: rgb(70, 69, 69);
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0px;
+            font-size: 12px;
+            padding: 0px 13px 5px 8px;
+          }
+          .t6 {
+            float: left;
+            color: black;
+            margin: 0px;
+            font-size: 11px;
+            padding-left: 8px;
+            padding-bottom: 10px;
+            margin-top: -2px;
+          }
+          .t7 {
+            float: right;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 9px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+          }
+        }
+      }
+    }
+  }
+}
+// .content::-webkit-scrollbar {
+//   width: 0px;
+// }
+ion-footer{
+  .f-row{
+    text-align: center;
+    height:50px;
+    background-color: #f4f5f8;
+    .f-col {
+      text-align: center;
+      // border: 1px solid yellow;
+      .f-icon1 {
+        text-align: center;
+        font-size: 27px;
+        margin-top: 7px;
+        color: black;
+      }
+      .c-o {
+        color: rgb(228, 72, 11);
+      }
+      .f-icon1:hover {
+        color: rgb(228, 72, 11);
+        cursor: pointer;
+      }
+      // .icon:hover {
+      //   color: rgb(228, 72, 11);
+      // }
+    }
+  }
+}
